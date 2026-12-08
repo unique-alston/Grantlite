@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Grantlite · MCEL Funder Research</title><link rel="stylesheet" href="/style.css"></head>
+<body>
+<header><h1>Grantlite</h1>
+<nav><button data-view="discover" class="on">Discover</button><button data-view="lists">Lists</button></nav>
+<span class="stat" id="dbstat"></span></header>
+<main>
+
+<!-- DISCOVER -->
+<section id="v-discover">
+<div class="card">
+<h2>Funders that give to organizations like MCEL</h2>
+<p class="note" style="margin-top:0">Ranked from IRS Form 990-PF and Schedule I grant records: every grant a foundation actually paid, by recipient, amount and year. A funder ranks higher when it funds MCEL's peers (New Leaders, Profound Gentlemen, Surge Institute, Holdsworth Center and others), school and educator leadership, or educators and men of color, and when it accepts applications. Hard filters: average grant $10,000+, giving to a priority state or nationally, education giving. Budget caps and 2027 dates are checked during verification.</p>
+<div class="filters">
+<input id="fq" placeholder="Search funder, peer or grantee" style="min-width:240px">
+<select id="ftier"><option value="">All priorities</option><option value="1" selected>Priority 1 only</option><option value="2">Priority 1–2</option></select>
+<select id="fgeo"><option value="">Any geography</option><option value="priority">Priority states</option><option value="national">National</option></select>
+<select id="fstate"><option value="">Any state</option></select>
+<select id="favg"><option value="">Avg grant $10K+</option><option value="25000">$25K+</option><option value="50000">$50K+</option><option value="100000">$100K+</option></select>
+<label class="ck"><input type="checkbox" id="fpeers"> Funds MCEL peers</label>
+<label class="ck"><input type="checkbox" id="fopen"> Accepts applications</label>
+<label class="ck"><input type="checkbox" id="ftracked" checked> Hide funders already on the workbook</label>
+</div>
+<div class="row" style="justify-content:space-between"><span class="note" id="pcount"></span>
+<span class="row">Add to <select id="addto"></select></span></div>
+</div>
+<div id="plist"></div>
+<div class="row" style="justify-content:center;margin:10px 0 40px"><button class="s" id="pmore" style="display:none">Show more</button></div>
+</section>
+
+<!-- LISTS -->
+<section id="v-lists" hidden>
+<div class="card">
+<div class="row" style="justify-content:space-between;margin-bottom:12px">
+<h2 style="margin:0">Lists <span class="stat" id="count"></span></h2>
+<div class="row"><label class="ck"><input type="checkbox" id="vonly"> Verified only</label>
+<button class="s" id="undo" disabled>Undo delete</button><button class="s" id="rsq">Research request</button>
+<button class="s" id="expAll">Export all lists</button><button class="p" id="exp">Export this list</button></div></div>
+<div class="tabs" id="tabs"></div>
+<textarea id="ldesc" rows="2" style="margin:0 0 10px;font-size:13px" placeholder="List description (what it is for, which search it came from). Saved automatically."></textarea>
+<textarea id="lcrit" rows="2" style="margin:0 0 10px;font-size:13px" placeholder="Search criteria used for this list. Saved automatically."></textarea>
+<div class="cf" id="cf"></div>
+<div class="note" style="margin-bottom:12px"><b>Verified:</b> ✓ = checked against the funder's own website (date and method shown) · ○ Unverified = from tax filings, AI or listings only; unverified rows are capped at Priority 2.<br>
+<b>Priority:</b> (1) STRONG FIT: funds MCEL's areas of expertise, has an open way to apply, and serves a priority state or funds nationally · (2) MEDIUM FIT: adjacent areas, invitation-only funders (tagged Relationship) and unverified leads · (3) LOWER-PRIORITY FIT: little stated overlap, or fit not confirmed. Click any cell to edit; changes save automatically.</div>
+<div class="tw"><table class="sheet"><thead><tr><th>Verified</th><th>Priority</th><th>Grant Cycle (Annual/Quarterly)</th><th>MCEL Program</th><th>Funder</th><th>Funder Profile (Contact Information)</th><th>Grant Name</th><th>Amount</th><th>Application Requirements</th><th>Funding Description (RFP)</th><th>Owner</th><th>Deadline</th><th>Submission Date</th><th>Action Item</th><th>Status</th><th>Notes (Passwords/Account access, etc)</th><th></th></tr></thead><tbody id="tb"></tbody></table></div>
+<div id="rmv" style="margin:10px 0"></div>
+<div class="msg" id="m3"></div>
+</div>
+</section>
+</main>
+
+<div class="drawer" id="drawer"></div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js"></script>
+<script src="/app.js"></script>
+</body></html>

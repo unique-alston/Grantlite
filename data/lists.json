@@ -1,29 +1,30 @@
 [
   {
     "id": "l1",
-    "desc": "Pages 10-11 ( Search criteria filter: Maryland, Texas, Virginia, DC | No time constraint ). \n*11/15-PUSHED TO MAIN SHEET*",
     "name": "List 1",
-    "ord": 0
+    "ord": 0,
+    "descr": "Pages 10-11 ( Search criteria filter: Maryland, Texas, Virginia, DC | No time constraint ). \n*11/15-PUSHED TO MAIN SHEET*",
+    "crit": ""
   },
   {
     "id": "l1794865901009",
-    "crit": "(\"11/16 Search Criteria 2\") LOCATIONS (17): California · Florida · Georgia · Illinois · Iowa · Kansas · Maryland · Missouri · Nebraska · New Jersey · New York · North Carolina · Pennsylvania · South Carolina · Texas · Virginia · Washington, DC\n\nOTHER CRITERIA (44): Community Development: General · Economic Development: General · Employment/Job Training/Workforce Development · Financial Literacy/Financial Services · Small Business/Entrepreneurship · Sustainable Development · Education: General · After-School/Out-of-School Programs · Charter Schools · Curriculum Development · Education Reform/Innovation · Higher Education · K-12 Education · Literacy · Private Education · School-to-Work · Special Education · STEM Education · Teacher/Faculty Development · Media/Communications: General · Economics/Business · Technology · Social Services: General · Social Issues: General · At-Risk Youth · Basic Needs · Civil Rights · Community Organizing/Engagement · Crime/Violence Prevention · Crisis Intervention · Economic Empowerment/Security · Economic Justice · Families/Parenting · Mentoring · Personal Development Programs · Social Change · Social Justice/Equality · Target Populations: General · Black/African American communities · Low-Income · Racial or ethnic minority communities · Awards/Prizes · Challenge Grants · Endowment\n\nDEADLINE WINDOW (3): Next 30 Days · Next 31-90 Days · Next 91-180 Days",
-    "desc": "November 16 List Search: Grantstation |18 states | 85 result, 4 pages (COMPLETED AND UPLOADED MAIN)",
     "name": "List 2",
-    "ord": 1
+    "ord": 1,
+    "descr": "November 16 List Search: Grantstation |18 states | 85 result, 4 pages (COMPLETED AND UPLOADED MAIN)",
+    "crit": "(\"11/16 Search Criteria 2\") LOCATIONS (17): California · Florida · Georgia · Illinois · Iowa · Kansas · Maryland · Missouri · Nebraska · New Jersey · New York · North Carolina · Pennsylvania · South Carolina · Texas · Virginia · Washington, DC\n\nOTHER CRITERIA (44): Community Development: General · Economic Development: General · Employment/Job Training/Workforce Development · Financial Literacy/Financial Services · Small Business/Entrepreneurship · Sustainable Development · Education: General · After-School/Out-of-School Programs · Charter Schools · Curriculum Development · Education Reform/Innovation · Higher Education · K-12 Education · Literacy · Private Education · School-to-Work · Special Education · STEM Education · Teacher/Faculty Development · Media/Communications: General · Economics/Business · Technology · Social Services: General · Social Issues: General · At-Risk Youth · Basic Needs · Civil Rights · Community Organizing/Engagement · Crime/Violence Prevention · Crisis Intervention · Economic Empowerment/Security · Economic Justice · Families/Parenting · Mentoring · Personal Development Programs · Social Change · Social Justice/Equality · Target Populations: General · Black/African American communities · Low-Income · Racial or ethnic minority communities · Awards/Prizes · Challenge Grants · Endowment\n\nDEADLINE WINDOW (3): Next 30 Days · Next 31-90 Days · Next 91-180 Days"
   },
   {
     "id": "l1795936941301",
-    "crit": "",
-    "desc": "Nov 29, 2026. Utilized the \"Find 10 funders\" button above twice. Received 20 funders and went through them. Completed Dec 1.",
     "name": "List 3",
-    "ord": 2
+    "ord": 2,
+    "descr": "Nov 29, 2026. Utilized the \"Find 10 funders\" button above twice. Received 20 funders and went through them. Completed Dec 1.",
+    "crit": ""
   },
   {
     "id": "l1796703034394",
-    "crit": "",
-    "desc": "",
     "name": "List 4",
-    "ord": 3
+    "ord": 3,
+    "descr": "",
+    "crit": ""
   }
 ]

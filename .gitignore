@@ -6,3 +6,5 @@ node_modules/
 *.db
 *.db-journal
 /cache/
+*.db-wal
+*.db-shm

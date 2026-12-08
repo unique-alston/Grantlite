@@ -1,275 +1,314 @@
 [
   {
-    "id": "l1794865901009__cherokeepreservation",
-    "at": "2026-11-18",
-    "fid": "cherokeepreservation",
-    "funder": "Cherokee Preservation Foundation",
-    "list": "l1794865901009"
-  },
-  {
-    "id": "l1794865901009__communityforcloudcounty",
-    "at": "2026-11-16",
-    "fid": "communityforcloudcounty",
-    "funder": "Community Foundation for Cloud County",
-    "list": "l1794865901009"
-  },
-  {
-    "id": "l1794865901009__georgeaandmargaretmeecharitable",
-    "at": "2026-11-18",
-    "fid": "georgeaandmargaretmeecharitable",
-    "funder": "George A. and Margaret Mee Charitable Foundation",
-    "list": "l1794865901009"
-  },
-  {
-    "id": "l1794865901009__georgeialden",
-    "at": "2026-11-19",
-    "fid": "georgeialden",
-    "funder": "The George I. Alden Trust",
-    "list": "l1794865901009"
-  },
-  {
-    "id": "l1794865901009__greatersalinacommunityforgreatersalina",
-    "at": "2026-11-18",
-    "fid": "greatersalinacommunityforgreatersalina",
-    "funder": "Greater Salina Community Foundation (Fund for Greater Salina)",
-    "list": "l1794865901009"
-  },
-  {
-    "id": "l1794865901009__gulfcoastmedical",
-    "at": "2026-11-18",
-    "fid": "gulfcoastmedical",
-    "funder": "Gulf Coast Medical Foundation",
-    "list": "l1794865901009"
-  },
-  {
-    "id": "l1794865901009__islacarrollturnerfriendship",
-    "at": "2026-11-18",
-    "fid": "islacarrollturnerfriendship",
-    "funder": "Isla Carroll Turner Friendship Trust",
-    "list": "l1794865901009"
-  },
-  {
-    "id": "l1794865901009__joyce",
-    "at": "2026-11-17",
-    "fid": "joyce",
-    "funder": "The Joyce Foundation",
-    "list": "l1794865901009"
-  },
-  {
-    "id": "l1794865901009__mabee",
-    "at": "2026-11-17",
-    "fid": "mabee",
-    "funder": "Mabee Foundation",
-    "list": "l1794865901009"
-  },
-  {
-    "id": "l1794865901009__mebanecharitable",
-    "at": "2026-11-18",
-    "fid": "mebanecharitable",
-    "funder": "Mebane Charitable Foundation",
-    "list": "l1794865901009"
-  },
-  {
-    "id": "l1794865901009__middendorf",
-    "at": "2026-11-18",
-    "fid": "middendorf",
-    "funder": "Middendorf Foundation",
-    "list": "l1794865901009"
-  },
-  {
-    "id": "l1794865901009__paloaltocountygamingdevelopment",
-    "at": "2026-11-18",
-    "fid": "paloaltocountygamingdevelopment",
-    "funder": "Palo Alto County Gaming Development Corporation",
-    "list": "l1794865901009"
-  },
-  {
-    "id": "l1794865901009__peoplessecuritycharitable",
-    "at": "2026-11-18",
-    "fid": "peoplessecuritycharitable",
-    "funder": "Peoples Security Charitable Foundation",
-    "list": "l1794865901009"
-  },
-  {
-    "id": "l1794865901009__robertgcabelliiiandmaudemorgancabell",
-    "at": "2026-11-18",
-    "fid": "robertgcabelliiiandmaudemorgancabell",
-    "funder": "The Robert G. Cabell, III and Maude Morgan Cabell Foundation",
-    "list": "l1794865901009"
-  },
-  {
-    "id": "l1794865901009__royjcarvercharitable",
-    "at": "2026-11-18",
-    "fid": "royjcarvercharitable",
-    "funder": "The Roy J. Carver Charitable Trust",
-    "list": "l1794865901009"
-  },
-  {
-    "id": "l1794865901009__shermancountycommunity",
-    "at": "2026-11-18",
-    "fid": "shermancountycommunity",
-    "funder": "Sherman County Community Foundation",
-    "list": "l1794865901009"
-  },
-  {
-    "id": "l1794865901009__southeastvirginiacommunity",
-    "at": "2026-11-18",
-    "fid": "southeastvirginiacommunity",
-    "funder": "Southeast Virginia Community Foundation",
-    "list": "l1794865901009"
-  },
-  {
-    "id": "l1794865901009__williamhhannon",
-    "at": "2026-11-18",
-    "fid": "williamhhannon",
-    "funder": "William H. Hannon Foundation",
-    "list": "l1794865901009"
-  },
-  {
-    "id": "l1795936941301__arthurmblank",
-    "at": "2026-12-01",
-    "fid": "arthurmblank",
-    "funder": "Arthur M. Blank Family Foundation",
-    "list": "l1795936941301"
-  },
-  {
-    "id": "l1795936941301__billandmelindagates",
-    "at": "2026-12-01",
-    "fid": "billandmelindagates",
-    "funder": "Bill & Melinda Gates Foundation",
-    "list": "l1795936941301"
-  },
-  {
-    "id": "l1795936941301__helioseducation",
-    "at": "2026-12-01",
-    "fid": "helioseducation",
-    "funder": "Helios Education Foundation",
-    "list": "l1795936941301"
-  },
-  {
-    "id": "l1795936941301__houstonendowment",
-    "at": "2026-11-29",
-    "fid": "houstonendowment",
-    "funder": "Houston Endowment",
-    "list": "l1795936941301"
-  },
-  {
-    "id": "l1795936941301__kern",
-    "at": "2026-11-30",
-    "fid": "kern",
-    "funder": "The Kern Family Foundation",
-    "list": "l1795936941301"
-  },
-  {
-    "id": "l1795936941301__overdeck",
-    "at": "2026-12-01",
-    "fid": "overdeck",
-    "funder": "Overdeck Family Foundation",
-    "list": "l1795936941301"
-  },
-  {
-    "id": "l1795936941301__robertrmccormick",
-    "at": "2026-12-01",
-    "fid": "robertrmccormick",
-    "funder": "Robert R. McCormick Foundation",
-    "list": "l1795936941301"
-  },
-  {
-    "id": "l1795936941301__sherwood",
-    "at": "2026-11-30",
-    "fid": "sherwood",
-    "funder": "The Sherwood Foundation",
-    "list": "l1795936941301"
-  },
-  {
-    "id": "l1795936941301__stuart",
-    "at": "2026-12-01",
-    "fid": "stuart",
-    "funder": "Stuart Foundation",
-    "list": "l1795936941301"
-  },
-  {
-    "id": "l1__ashgrovecharitable",
-    "at": "2026-11-15",
-    "fid": "ashgrovecharitable",
+    "key": "l1__ashgrovecharitable",
+    "list_id": "l1",
+    "funder_id": "ashgrovecharitable",
     "funder": "Ash Grove Charitable Foundation",
-    "list": "l1"
+    "removed_on": "2026-11-15",
+    "ein": null
   },
   {
-    "id": "l1__dana",
-    "at": "2026-11-15",
-    "fid": "dana",
+    "key": "l1__dana",
+    "list_id": "l1",
+    "funder_id": "dana",
     "funder": "Dana Foundation",
-    "list": "l1"
+    "removed_on": "2026-11-15",
+    "ein": null
   },
   {
-    "id": "l1__employeescommunityofboeing",
-    "at": "2026-11-15",
-    "fid": "employeescommunityofboeing",
+    "key": "l1__employeescommunityofboeing",
+    "list_id": "l1",
+    "funder_id": "employeescommunityofboeing",
     "funder": "Employees Community Fund of Boeing",
-    "list": "l1"
+    "removed_on": "2026-11-15",
+    "ein": null
   },
   {
-    "id": "l1__federalhomeloanbankofdallas",
-    "at": "2026-11-15",
-    "fid": "federalhomeloanbankofdallas",
+    "key": "l1__federalhomeloanbankofdallas",
+    "list_id": "l1",
+    "funder_id": "federalhomeloanbankofdallas",
     "funder": "Federal Home Loan Bank of Dallas",
-    "list": "l1"
+    "removed_on": "2026-11-15",
+    "ein": null
   },
   {
-    "id": "l1__hallmarkcommunityinvolvementprogram",
-    "at": "2026-11-16",
-    "fid": "hallmarkcommunityinvolvementprogram",
+    "key": "l1__hallmarkcommunityinvolvementprogram",
+    "list_id": "l1",
+    "funder_id": "hallmarkcommunityinvolvementprogram",
     "funder": "Hallmark Community Involvement Program",
-    "list": "l1"
+    "removed_on": "2026-11-16",
+    "ein": null
   },
   {
-    "id": "l1__henryandruthblausteinrosenberg",
-    "at": "2026-11-16",
-    "fid": "henryandruthblausteinrosenberg",
+    "key": "l1__henryandruthblausteinrosenberg",
+    "list_id": "l1",
+    "funder_id": "henryandruthblausteinrosenberg",
     "funder": "Henry and Ruth Blaustein Rosenberg Foundation",
-    "list": "l1"
+    "removed_on": "2026-11-16",
+    "ein": null
   },
   {
-    "id": "l1__hersheyfoodscorporatecontributionsprogram",
-    "at": "2026-11-16",
-    "fid": "hersheyfoodscorporatecontributionsprogram",
+    "key": "l1__hersheyfoodscorporatecontributionsprogram",
+    "list_id": "l1",
+    "funder_id": "hersheyfoodscorporatecontributionsprogram",
     "funder": "Hershey Foods Corporate Contributions Program",
-    "list": "l1"
+    "removed_on": "2026-11-16",
+    "ein": null
   },
   {
-    "id": "l1__jackkentcooke",
-    "at": "2026-11-16",
-    "fid": "jackkentcooke",
+    "key": "l1__jackkentcooke",
+    "list_id": "l1",
+    "funder_id": "jackkentcooke",
     "funder": "Jack Kent Cooke Foundation",
-    "list": "l1"
+    "removed_on": "2026-11-16",
+    "ein": null
   },
   {
-    "id": "l1__knappcommunitycare",
-    "at": "2026-11-16",
-    "fid": "knappcommunitycare",
+    "key": "l1__knappcommunitycare",
+    "list_id": "l1",
+    "funder_id": "knappcommunitycare",
     "funder": "Knapp Community Care Foundation",
-    "list": "l1"
+    "removed_on": "2026-11-16",
+    "ein": null
   },
   {
-    "id": "l1__mcwane",
-    "at": "2026-11-16",
-    "fid": "mcwane",
+    "key": "l1__mcwane",
+    "list_id": "l1",
+    "funder_id": "mcwane",
     "funder": "McWane Foundation",
-    "list": "l1"
+    "removed_on": "2026-11-16",
+    "ein": null
   },
   {
-    "id": "l1__novartisusandnovartisgivingprograms",
-    "at": "2026-11-16",
-    "fid": "novartisusandnovartisgivingprograms",
+    "key": "l1__novartisusandnovartisgivingprograms",
+    "list_id": "l1",
+    "funder_id": "novartisusandnovartisgivingprograms",
     "funder": "Novartis U.S. Foundation and Novartis Giving Programs",
-    "list": "l1"
+    "removed_on": "2026-11-16",
+    "ein": null
   },
   {
-    "id": "l1__wrgrace",
-    "at": "2026-11-16",
-    "fid": "wrgrace",
+    "key": "l1__wrgrace",
+    "list_id": "l1",
+    "funder_id": "wrgrace",
     "funder": "W.R. Grace Foundation",
-    "list": "l1"
+    "removed_on": "2026-11-16",
+    "ein": null
+  },
+  {
+    "key": "l1794865901009__cherokeepreservation",
+    "list_id": "l1794865901009",
+    "funder_id": "cherokeepreservation",
+    "funder": "Cherokee Preservation Foundation",
+    "removed_on": "2026-11-18",
+    "ein": null
+  },
+  {
+    "key": "l1794865901009__communityforcloudcounty",
+    "list_id": "l1794865901009",
+    "funder_id": "communityforcloudcounty",
+    "funder": "Community Foundation for Cloud County",
+    "removed_on": "2026-11-16",
+    "ein": null
+  },
+  {
+    "key": "l1794865901009__georgeaandmargaretmeecharitable",
+    "list_id": "l1794865901009",
+    "funder_id": "georgeaandmargaretmeecharitable",
+    "funder": "George A. and Margaret Mee Charitable Foundation",
+    "removed_on": "2026-11-18",
+    "ein": null
+  },
+  {
+    "key": "l1794865901009__georgeialden",
+    "list_id": "l1794865901009",
+    "funder_id": "georgeialden",
+    "funder": "The George I. Alden Trust",
+    "removed_on": "2026-11-19",
+    "ein": null
+  },
+  {
+    "key": "l1794865901009__greatersalinacommunityforgreatersalina",
+    "list_id": "l1794865901009",
+    "funder_id": "greatersalinacommunityforgreatersalina",
+    "funder": "Greater Salina Community Foundation (Fund for Greater Salina)",
+    "removed_on": "2026-11-18",
+    "ein": null
+  },
+  {
+    "key": "l1794865901009__gulfcoastmedical",
+    "list_id": "l1794865901009",
+    "funder_id": "gulfcoastmedical",
+    "funder": "Gulf Coast Medical Foundation",
+    "removed_on": "2026-11-18",
+    "ein": null
+  },
+  {
+    "key": "l1794865901009__islacarrollturnerfriendship",
+    "list_id": "l1794865901009",
+    "funder_id": "islacarrollturnerfriendship",
+    "funder": "Isla Carroll Turner Friendship Trust",
+    "removed_on": "2026-11-18",
+    "ein": null
+  },
+  {
+    "key": "l1794865901009__joyce",
+    "list_id": "l1794865901009",
+    "funder_id": "joyce",
+    "funder": "The Joyce Foundation",
+    "removed_on": "2026-11-17",
+    "ein": null
+  },
+  {
+    "key": "l1794865901009__mabee",
+    "list_id": "l1794865901009",
+    "funder_id": "mabee",
+    "funder": "Mabee Foundation",
+    "removed_on": "2026-11-17",
+    "ein": null
+  },
+  {
+    "key": "l1794865901009__mebanecharitable",
+    "list_id": "l1794865901009",
+    "funder_id": "mebanecharitable",
+    "funder": "Mebane Charitable Foundation",
+    "removed_on": "2026-11-18",
+    "ein": null
+  },
+  {
+    "key": "l1794865901009__middendorf",
+    "list_id": "l1794865901009",
+    "funder_id": "middendorf",
+    "funder": "Middendorf Foundation",
+    "removed_on": "2026-11-18",
+    "ein": null
+  },
+  {
+    "key": "l1794865901009__paloaltocountygamingdevelopment",
+    "list_id": "l1794865901009",
+    "funder_id": "paloaltocountygamingdevelopment",
+    "funder": "Palo Alto County Gaming Development Corporation",
+    "removed_on": "2026-11-18",
+    "ein": null
+  },
+  {
+    "key": "l1794865901009__peoplessecuritycharitable",
+    "list_id": "l1794865901009",
+    "funder_id": "peoplessecuritycharitable",
+    "funder": "Peoples Security Charitable Foundation",
+    "removed_on": "2026-11-18",
+    "ein": null
+  },
+  {
+    "key": "l1794865901009__robertgcabelliiiandmaudemorgancabell",
+    "list_id": "l1794865901009",
+    "funder_id": "robertgcabelliiiandmaudemorgancabell",
+    "funder": "The Robert G. Cabell, III and Maude Morgan Cabell Foundation",
+    "removed_on": "2026-11-18",
+    "ein": null
+  },
+  {
+    "key": "l1794865901009__royjcarvercharitable",
+    "list_id": "l1794865901009",
+    "funder_id": "royjcarvercharitable",
+    "funder": "The Roy J. Carver Charitable Trust",
+    "removed_on": "2026-11-18",
+    "ein": null
+  },
+  {
+    "key": "l1794865901009__shermancountycommunity",
+    "list_id": "l1794865901009",
+    "funder_id": "shermancountycommunity",
+    "funder": "Sherman County Community Foundation",
+    "removed_on": "2026-11-18",
+    "ein": null
+  },
+  {
+    "key": "l1794865901009__southeastvirginiacommunity",
+    "list_id": "l1794865901009",
+    "funder_id": "southeastvirginiacommunity",
+    "funder": "Southeast Virginia Community Foundation",
+    "removed_on": "2026-11-18",
+    "ein": null
+  },
+  {
+    "key": "l1794865901009__williamhhannon",
+    "list_id": "l1794865901009",
+    "funder_id": "williamhhannon",
+    "funder": "William H. Hannon Foundation",
+    "removed_on": "2026-11-18",
+    "ein": null
+  },
+  {
+    "key": "l1795936941301__arthurmblank",
+    "list_id": "l1795936941301",
+    "funder_id": "arthurmblank",
+    "funder": "Arthur M. Blank Family Foundation",
+    "removed_on": "2026-12-01",
+    "ein": null
+  },
+  {
+    "key": "l1795936941301__billandmelindagates",
+    "list_id": "l1795936941301",
+    "funder_id": "billandmelindagates",
+    "funder": "Bill & Melinda Gates Foundation",
+    "removed_on": "2026-12-01",
+    "ein": null
+  },
+  {
+    "key": "l1795936941301__helioseducation",
+    "list_id": "l1795936941301",
+    "funder_id": "helioseducation",
+    "funder": "Helios Education Foundation",
+    "removed_on": "2026-12-01",
+    "ein": null
+  },
+  {
+    "key": "l1795936941301__houstonendowment",
+    "list_id": "l1795936941301",
+    "funder_id": "houstonendowment",
+    "funder": "Houston Endowment",
+    "removed_on": "2026-11-29",
+    "ein": null
+  },
+  {
+    "key": "l1795936941301__kern",
+    "list_id": "l1795936941301",
+    "funder_id": "kern",
+    "funder": "The Kern Family Foundation",
+    "removed_on": "2026-11-30",
+    "ein": null
+  },
+  {
+    "key": "l1795936941301__overdeck",
+    "list_id": "l1795936941301",
+    "funder_id": "overdeck",
+    "funder": "Overdeck Family Foundation",
+    "removed_on": "2026-12-01",
+    "ein": null
+  },
+  {
+    "key": "l1795936941301__robertrmccormick",
+    "list_id": "l1795936941301",
+    "funder_id": "robertrmccormick",
+    "funder": "Robert R. McCormick Foundation",
+    "removed_on": "2026-12-01",
+    "ein": null
+  },
+  {
+    "key": "l1795936941301__sherwood",
+    "list_id": "l1795936941301",
+    "funder_id": "sherwood",
+    "funder": "The Sherwood Foundation",
+    "removed_on": "2026-11-30",
+    "ein": null
+  },
+  {
+    "key": "l1795936941301__stuart",
+    "list_id": "l1795936941301",
+    "funder_id": "stuart",
+    "funder": "Stuart Foundation",
+    "removed_on": "2026-12-01",
+    "ein": null
   }
 ]

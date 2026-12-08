@@ -1,0 +1,15 @@
+{
+  "name": "grantlite",
+  "version": "0.1.0",
+  "private": true,
+  "description": "MCEL funder research: IRS giving data, peer-funder ranking and team funder lists",
+  "engines": { "node": ">=22.5" },
+  "scripts": {
+    "start": "node --no-warnings app/server.js",
+    "data:irs": "python3 pipeline/irs_ingest.py 2024 2025 2026",
+    "data:import": "python3 pipeline/import_artifact.py",
+    "data:score": "python3 pipeline/score.py",
+    "data:export": "python3 scripts/funders.py export",
+    "setup": "npm run data:import && npm run data:irs && npm run data:score"
+  }
+}

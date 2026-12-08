@@ -1,0 +1,34 @@
+{
+  "_about": "Organizations whose work resembles MCEL's. A foundation that has funded several of these is a strong prospect for MCEL. weight: 1 = close peer, 0.5 = broader peer. aliases are matched against grant recipient names after normalization (upper case, punctuation removed, leading THE and trailing INC/CORP/LLC dropped). Edit freely, then re-run pipeline/score.py.",
+  "self": [
+    {"name": "Men of Color in Educational Leadership (MCEL)", "aliases": ["MEN OF COLOR IN EDUCATIONAL LEADERSHIP", "MEN OF COLOR IN EDUCATION AND LEADERSHIP", "MEN OF COLOR IN EDUCATION LEADERSHIP"]}
+  ],
+  "peers": [
+    {"name": "New Leaders", "weight": 1, "aliases": ["NEW LEADERS", "NEW LEADERS FOR NEW SCHOOLS"]},
+    {"name": "Leading Educators", "weight": 1, "aliases": ["LEADING EDUCATORS"]},
+    {"name": "Profound Gentlemen", "weight": 1, "aliases": ["PROFOUND GENTLEMEN"]},
+    {"name": "The Surge Institute", "weight": 1, "aliases": ["SURGE INSTITUTE"]},
+    {"name": "Center for Black Educator Development", "weight": 1, "aliases": ["CENTER FOR BLACK EDUCATOR DEVELOPMENT"]},
+    {"name": "Latinos for Education", "weight": 1, "aliases": ["LATINOS FOR EDUCATION"]},
+    {"name": "The Holdsworth Center", "weight": 1, "aliases": ["HOLDSWORTH CENTER"]},
+    {"name": "The Leadership Academy (NYC Leadership Academy)", "weight": 1, "aliases": ["NEW YORK CITY LEADERSHIP ACADEMY", "NYC LEADERSHIP ACADEMY"]},
+    {"name": "Pahara Institute", "weight": 1, "aliases": ["PAHARA INSTITUTE", "PAHARA ASPEN EDUCATION FELLOWSHIP"]},
+    {"name": "National Alliance of Black School Educators", "weight": 1, "aliases": ["NATIONAL ALLIANCE OF BLACK SCHOOL EDUCATORS", "NABSE"]},
+    {"name": "Association of Latino Administrators and Superintendents", "weight": 1, "aliases": ["ASSOCIATION OF LATINO ADMINISTRATORS AND SUPERINTENDENTS"]},
+    {"name": "Coalition of Schools Educating Boys of Color", "weight": 1, "aliases": ["COALITION OF SCHOOLS EDUCATING BOYS OF COLOR", "COSEBOC"]},
+    {"name": "Black Teacher Collaborative", "weight": 1, "aliases": ["BLACK TEACHER COLLABORATIVE"]},
+    {"name": "Chiefs for Change", "weight": 1, "aliases": ["CHIEFS FOR CHANGE"]},
+    {"name": "Learning Forward", "weight": 1, "aliases": ["LEARNING FORWARD"]},
+    {"name": "Leadership for Educational Equity", "weight": 0.5, "aliases": ["LEADERSHIP FOR EDUCATIONAL EQUITY"]},
+    {"name": "TNTP", "weight": 0.5, "aliases": ["TNTP", "NEW TEACHER PROJECT"]},
+    {"name": "Teach Plus", "weight": 0.5, "aliases": ["TEACH PLUS"]},
+    {"name": "Education Pioneers", "weight": 0.5, "aliases": ["EDUCATION PIONEERS"]},
+    {"name": "Instruction Partners", "weight": 0.5, "aliases": ["INSTRUCTION PARTNERS"]},
+    {"name": "Relay Graduate School of Education", "weight": 0.5, "aliases": ["RELAY GRADUATE SCHOOL OF EDUCATION"]},
+    {"name": "The Education Trust", "weight": 0.5, "aliases": ["EDUCATION TRUST"]},
+    {"name": "BMe Community", "weight": 0.5, "aliases": ["BME COMMUNITY"]},
+    {"name": "My Brother's Keeper Alliance", "weight": 0.5, "aliases": ["MY BROTHERS KEEPER ALLIANCE"]},
+    {"name": "Campaign for Black Male Achievement", "weight": 0.5, "aliases": ["CAMPAIGN FOR BLACK MALE ACHIEVEMENT"]},
+    {"name": "NAESP Foundation", "weight": 0.5, "aliases": ["NAESP FOUNDATION", "NATIONAL ASSOCIATION OF ELEMENTARY SCHOOL PRINCIPALS FOUNDATION"]}
+  ]
+}

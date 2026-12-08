@@ -13,18 +13,23 @@ Every prospect shows real comparable grants from the filings. The team adds pros
 
 ## Run it
 
-You need Node 22.5+ and Python 3.10+. There are no packages to install.
+You need Node 22.5+ and Python 3.10+ (on Windows, tick "Add Python to PATH" when installing). There are no packages to install.
+
+**Fast setup: use the prebuilt database** (`grantlite-db.sqlite.gz`, about 84 MB, from the 2026-12-08 build)
 
 ```bash
-npm run setup     # import data/*.json, download and process IRS data (about 1 hour), rank prospects
-npm start         # http://localhost:3000
+npm run data:prebuilt -- path/to/grantlite-db.sqlite.gz
+npm start
 ```
 
-To require a shared team password, set it when starting:
+**Full setup: build the data yourself** (downloads about 5 GB of IRS files and takes about an hour; on Windows a few IRS files need an `unzip` tool on the PATH)
 
 ```bash
-GRANTLITE_PASSWORD='choose-one' GRANTLITE_SECRET='long-random-string' npm start
+npm run setup
+npm start
 ```
+
+Then open http://localhost:3000. To require a shared team password, set `GRANTLITE_PASSWORD` (and `GRANTLITE_SECRET`, a long random string) before `npm start`.
 
 ## Where data lives
 

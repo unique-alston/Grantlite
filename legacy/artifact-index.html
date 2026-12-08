@@ -1,0 +1,328 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Grantlite AI</title><!-- v2 verification instructions -->
+<style>
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);--bg:#fafaf8;--card:#fff;--tx:#1d1d1b;--mut:#6b6b66;--bd:#e4e3dd;--ac:#1f4d3a;--acx:#fff;--warn:#b42318;--warnbg:#fdeceb;--ok:#e8f1ec}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#161615;--card:#1f1f1d;--tx:#ecebe6;--mut:#9a998f;--bd:#33332f;--ac:#7fc4a0;--acx:#10231a;--warn:#ff8a80;--warnbg:#3a1f1d;--ok:#1d2b24}}
+:root[data-theme="dark"]{--bg:#161615;--card:#1f1f1d;--tx:#ecebe6;--mut:#9a998f;--bd:#33332f;--ac:#7fc4a0;--acx:#10231a;--warn:#ff8a80;--warnbg:#3a1f1d;--ok:#1d2b24}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--tx);font:15px/1.55 -apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+main{max-width:1100px;margin:0 auto;padding:40px 24px 80px}
+h1{font-size:26px;font-weight:600;margin:0 0 4px;letter-spacing:-.01em}.sub{color:var(--mut);margin:0 0 32px}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:12px;padding:24px;margin-bottom:24px}
+h2{font-size:15px;font-weight:600;margin:0 0 12px}
+.row{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 16px}
+.chip{border:1px solid var(--bd);background:none;color:var(--mut);padding:4px 12px;border-radius:999px;font-size:13px;cursor:pointer}
+.chip.on{background:var(--ac);color:var(--acx);border-color:var(--ac)}
+button.p{background:var(--ac);color:var(--acx);border:0;padding:10px 18px;border-radius:8px;font-size:14px;font-weight:600;cursor:pointer}
+button.s{background:none;color:var(--tx);border:1px solid var(--bd);padding:9px 16px;border-radius:8px;font-size:14px;cursor:pointer}
+button:disabled{opacity:.5;cursor:default}
+textarea,select,input{width:100%;background:var(--bg);color:var(--tx);border:1px solid var(--bd);border-radius:8px;padding:10px;font:inherit}
+textarea{min-height:120px;resize:vertical}
+.note{color:var(--mut);font-size:13px}.msg{margin-top:12px;font-size:13px;color:var(--mut)}
+.tw{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:13px}
+th{text-align:left;color:var(--mut);font-weight:600;padding:8px 10px;border-bottom:1px solid var(--bd);white-space:nowrap}
+td{padding:10px;border-bottom:1px solid var(--bd);vertical-align:top;min-width:90px}
+td.w{min-width:240px}
+.tag{display:inline-block;padding:2px 8px;border-radius:6px;font-size:12px;background:var(--ok)}
+.tag.hot{background:var(--warnbg);color:var(--warn);font-weight:600}
+.x{background:none;border:0;color:var(--mut);cursor:pointer;font-size:16px}
+.stat{font-size:13px;color:var(--mut)}
+.lk{margin-top:4px;font-size:12px;display:flex;flex-direction:column;gap:2px}.lk a{color:var(--ac);text-decoration:underline;word-break:break-all}
+table.sheet th,table.sheet td{min-width:110px;border-right:1px solid var(--bd)}table.sheet td.wide{min-width:280px}table.sheet td [contenteditable]{white-space:pre-wrap;outline:none;min-height:1.4em}table.sheet td [contenteditable]:focus{background:var(--ok)}tr.soon td{background:var(--warnbg)}table.sheet th{text-align:center}
+.tabs{display:flex;gap:4px;align-items:flex-end;flex-wrap:wrap;margin:0 0 12px;border-bottom:1px solid var(--bd)}
+.tab{border:1px solid var(--bd);border-bottom:0;background:none;color:var(--mut);padding:7px 14px;border-radius:8px 8px 0 0;font-size:13px;cursor:pointer;display:flex;gap:8px;align-items:center;margin-bottom:-1px}
+.tab.on{background:var(--card);color:var(--tx);font-weight:600;border-color:var(--bd);border-bottom:1px solid var(--card)}
+.tab .n{font-size:11px;color:var(--mut);font-weight:400}.tab input{width:120px;padding:2px 6px;font-size:13px}
+.tab .xx{border:0;background:none;color:var(--mut);cursor:pointer;padding:0 0 0 2px;font-size:14px}
+.cf{display:none;margin:0 0 12px;padding:10px 12px;border:1px solid var(--warn);background:var(--warnbg);border-radius:8px;font-size:13px}
+.cf button{margin-left:8px;padding:5px 12px;font-size:13px}
+</style></head><body><main>
+<h1>MCEL Grant Finder</h1>
+<p class="sub"><span id="sv"></span><br>Find funders, qualify them against MCEL's priorities, and export the Grant/Funding tab as Excel.</p>
+
+<div class="card"><h2>1 · Find new leads</h2>
+<div class="note">Priority states. Every lead must serve one of these states or fund nationally; selected states are searched first.</div>
+<div class="chips" id="states"></div>
+<div class="row"><button class="p" id="find">Find 10 leads</button>
+<span class="note">Leads are modeled on MCEL's current funders and their peers. They come from AI knowledge (this page cannot browse the web), so every lead starts unverified, is capped at Priority 2, and names one comparable grant or "unknown". Blank facts are flagged for verification, not treated as a pass.</span></div>
+<div class="msg" id="m1"></div>
+<details style="margin-top:14px"><summary class="note" style="cursor:pointer">Optional: sort funder names exported from Candid or GrantStation</summary>
+<p class="note">Paste funder names, one per line. The AI only sorts them by priority and writes fit notes; amounts, deadlines and contacts stay blank until verification.</p>
+<textarea id="names" style="min-height:90px" placeholder="One funder name per line"></textarea>
+<div class="row" style="margin-top:10px"><button class="s" id="sortn">Sort names and write fit notes</button></div>
+<div class="msg" id="m1b"></div></details></div>
+
+<div class="card"><h2>2 · Bulk add from GrantStation or Candid</h2>
+<p class="note" style="margin-top:0">Paste a single funder profile or a whole GrantStation results list (200+ is fine). The tool works through it in sections and adds every funder that qualifies.</p>
+<textarea id="paste" placeholder="Paste GrantStation / Candid results or funder pages…"></textarea>
+<div class="row" style="margin-top:12px"><button class="p" id="ext">Extract all funders</button><button class="s" id="stp" style="display:none">Stop</button></div>
+<div class="msg" id="m2"></div></div>
+
+<div class="card"><div class="row" style="justify-content:space-between;margin-bottom:12px">
+<h2 style="margin:0">3 · Lists <span class="stat" id="count"></span> <span class="stat" id="sst" style="margin-left:8px"></span></h2>
+<div class="row"><label class="note" style="display:flex;gap:6px;align-items:center;white-space:nowrap;cursor:pointer"><input type="checkbox" id="vonly" style="width:auto;margin:0"> Verified only</label><button class="s" id="undo" disabled>Undo delete</button><button class="s" id="rsq">Research request</button><button class="s" id="clr">Clear list</button><button class="s" id="expAll">Export all lists</button><button class="p" id="exp">Export this list</button></div></div>
+<div class="tabs" id="tabs"></div><textarea id="ldesc" rows="2" style="min-height:0;margin:0 0 12px;font-size:13px" placeholder="Optional: add a description for this list (what it is for, which search it came from, etc.). Saved automatically."></textarea>
+<div id="lcwrap" style="margin:0 0 12px"><div style="font-size:12px;font-weight:600;color:var(--mut);margin:0 0 4px">Search criteria</div><div id="lcprev" tabindex="0" role="button" title="Click to see and edit the full criteria" style="border:1px solid var(--bd);border-radius:8px;padding:8px 10px;font-size:13px;cursor:pointer;white-space:nowrap;overflow:hidden;text-overflow:ellipsis"></div><textarea id="lcrit" rows="10" style="display:none;margin:0;font-size:13px" placeholder="Paste the filters used on GrantStation or Candid for this list (locations, subject areas, populations, deadline window). Saved automatically."></textarea><div id="lcbar" style="display:none;gap:8px;align-items:center;margin-top:6px"><button class="s" id="lcorg" type="button">Organize</button><button class="s" id="lcundo" type="button" style="display:none">Undo organize</button><span id="lcmsg" style="font-size:12px;color:var(--mut)"></span></div></div><div class="cf" id="cf"></div>
+<div class="note" style="margin-bottom:12px"><b>Verified column:</b> ✓ = checked against the funder's own website by Claude (with Claude in Chrome or a direct web fetch; the label under the date says which) · ○ Unverified = not yet (AI or listing information only); unverified leads are capped at Priority 2 until checked. The column is for your reference and is not included in the Excel export.<br>Priority definition (geography, invitation-only status and deadlines go in the Action Item): (1) STRONG FIT: funds MCEL's areas of expertise (education, school or educator leadership development, principal and educator professional learning, leaders of color, equity in education, or other MCEL program areas), has an open way to apply, and serves a priority state or funds nationally · (2) MEDIUM FIT: adjacent areas (workforce, youth, college access, community development, equity) where MCEL could frame a program; invitation-only funders (tagged Relationship) and unverified leads are capped here · (3) LOWER-PRIORITY FIT: little stated overlap, or fit cannot be confirmed from the funder's site. Rows are sorted by priority, then by most recent verification. Click any cell to edit; changes save automatically.</div><div class="tw"><table class="sheet"><thead><tr><th title="Was this row checked against the funder's own website (Claude in Chrome or web fetch)?">Verified</th><th>Priority</th><th>Grant Cycle (Annual/Quarterly)</th><th>MCEL Program</th><th>Funder</th><th>Funder Profile (Contact Information)</th><th>Grant Name</th><th>Amount</th><th>Application Requirements</th><th>Funding Description (RFP)</th><th>Owner</th><th>Deadline</th><th>Submission Date</th><th>Action Item</th><th>Status</th><th>Notes (Passwords/Account access, etc)</th><th></th></tr></thead><tbody id="tb"></tbody></table></div>
+<div id="rmv" style="margin:0 0 10px"></div><div class="msg" id="m3">Nothing yet. Run a search or paste a funder page above.</div></div>
+</main>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js"></script>
+<script>
+const STATES=["FL","GA","PA","NY","NJ","MD","DC","VA","TX","CA","IL","MO","KS","NE","IA","NC","SC"];
+const NAMES={FL:"Florida",GA:"Georgia",PA:"Pennsylvania",NY:"New York",NJ:"New Jersey",MD:"Maryland",DC:"Washington DC",VA:"Virginia",TX:"Texas",CA:"California",IL:"Illinois",MO:"Missouri",KS:"Kansas",NE:"Nebraska",IA:"Iowa",NC:"North Carolina",SC:"South Carolina"};
+const EXIST=["1954 Project","21CSLA","Aaron Straus and Lillie Straus Foundation","Albert and Ethel Herzstein Charitable Foundation","Albert M. Greenfield Foundation","Altman Foundation","Amgen Foundation","Andersen Corporate Foundation","Andrew Carnegie Foundation","Andrew W. Mellon Foundation","Ankeny Community School District Foundation","Annenberg Foundation","Annie E Casey Foundation","Arnold Ventures","Atlas Foundation for Autism","Aurora Public Schools Foundation","Aviv Foundation","Bader Philanthropies","Ballmer Group","Baltimore Community Foundation","Barr Foundation","Barry L. and Paula M. Downing Charitable Foundation","Bayer USA Foundation","Beaches Community Fund","Bernard & Audre Rapoport Foundation","Bezos Family Foundation","Bill & Melinda Gates Foundation","Black Philanthropy Initiative","Black Wellness Innovation Fund","Blue Meridian","Blue Meridian Partners","Booth Ferris Foundation","Borealis Philanthropy + Disability Inclusion Fund","Brady Education Foundation","Brock Family Foundation","Broward Education Foundation","Broward Schools Education Foundation","CAFE Group 1954","California Endowment","California Wellness Foundation","Cambiar Education","Carl B. and Florence E. King Foundation","Carmen Lucia Buck Foundation","Carnegie Corporation of New York","Casey's General Stores","Chamberlin Foundation","Chan Zuckerberg Initiative","Charles and Helen Schwab Foundation","Charles and Lynn Schusterman Family Philanthropies","Charles Koch Foundation","Charles Stewart Mott Foundation","Chicago Community Trust","Chicago Public Education Fund","Children First Fund","Ciresi Walburn Foundation","Citi Foundation","City Fund","Claude Worthington Benedum Foundation","College Football Playoff Foundation","Community Foundation for Greater Buffalo","Community Foundation for Northeast Florida","Community Foundation of Broward","Community Foundation of the Central Blue Ridge","Community Foundation of Washington County, MD","Community Foundation of Western North Carolina","ConocoPhillips","Cousins Foundation","Crankstart Foundation","Daniels Fund","Danville Regional Foundation","DC Education Fund","DeBartolo Family Foundation","Dennis & Phyllis Washington Foundation","Diana Davis Spencer Foundation","Dogwood Health Trust","Duke Energy Foundation","Earl Bane Foundation","ECMC Foundation","Educate Fairfax","Education Forward DC","Eisner Foundation","Emerson Collective","Ewing Marion Kauffman Foundation","F.M. Kirby Foundation","Fidelity Foundation","FISA Foundation","Ford Foundation","Fordham Street Foundation","Foundation for Fresno Unified Students","Foundation for Orange County Public Schools","Frances L. & Edwin L. Cummings Memorial Fund","Fund for the School District of Philadelphia","Gates Foundation","Georgia Foundation for Public Education","Georgia Pacific Foundation","Give Forward Foundation","Goizueta Foundation","Grable Foundation","Great Public Schools Now","Hal and Charlie Peterson Foundation","Hall Family Foundation","Harold Simmons Foundation","Harry and Jeanette Weinberg Foundation","Harry W. Bass, Jr. Foundation","Hasbro Children’s Fund","Heinz Endowments","Heising-Simons Foundation","Helen V Brach Foundation","Helios Education Foundation","Hoglund Foundation","Hollyhock Foundation","I.A. O'Shaughnessy Foundation","Imagine Learning Foundation","Innovating Worthy Projects Foundation","International Paper Co. Foundation","Irene S. Scully Family Foundation","J.E. and L.E. Mabee Foundation","J.W. Couch Foundation","Jacarlene Foundation","Jacob and Hilda Blaustein Foundation","James B Hunt Jr Institute for Educational Leadership & Policy Foundation","James B. and Lois R. Archer Charitable Foundation","James Irvine Foundation","John H. and Wilhelmina D. Harland Charitable Foundation","John K. and Luise V. Hanson Foundation","Jordan Brands","Joseph B. Whitehead Foundation","Joseph H. and Florence A. Roblee Foundation","Kansas City Public Schools Education Foundation","Kansas City, Kansas School Foundation for Excellence","Kate Marmion Charitable Foundation","Kauffman Foundation","Kearney Area Community Foundation","Kellogg Foundation","Kettering Family Foundation","Kilian J. and Caroline F. Schmitt Foundation","Kresge Foundation","Learning Disabilities Foundation of America","Lemnis","Longview Foundation in World Affairs","Lumina Foundation","M.D. Anderson Foundation","MacArthur Foundation","MacKenzie Scott","Margaret A Cargill Foundation","Martha-Ellen Tye Foundation","Mary Moody Northen Endowment","Max and Victoria Dreyfus Foundation","Meadows Foundation","Meyer Foundation","Michael & Susan Dell Foundation","Minneapolis Foundation","Mitsubishi Electric America Foundation","Monterey Peninsula Foundation","Moody Foundation","Moriah Fund","Morris & Gwendolyn Cafritz Foundation","NAESP","NASSP","National Center for Teacher Residencies","National Inclusion Project","NBC Universal Local Impact Grants Program","NEA Foundation for the Improvement of Education","Nellie Mae Education Foundation","New Profit","New York Community Trust","New York Women’s Foundation","NewSchools Venture Fund","Nord Family Foundation","Nordson Foundation","Nordstrom Corporate Grantmaking","North Carolina GlaxoSmithKline Foundation","NoVo Foundation","Oak Foundation","Open Society Foundations","Overdeck Family Foundation","Parker Foundation","Patrick J McGovern Foundation","Paul M Angell Family Foundation","Paul, John, Anton, and Doris Wirth Foundation","Peter & Carmen Lucia Buck Foundation","PPL Foundation","Proteus Fund","R. Howard Dobbs, Jr. Foundation","R.C. Smith Foundation","Rainwater Charitable Foundation","Ralph M. Parsons Foundation","Regions Community Engagement Program","Richard King Mellon Foundation","Robert Wood Johnson Foundation","Rose Hills Foundation","Roy and Christine Sturgis Charitable Trust","Roy J. Carver Charitable Trust","Ruderman Family Foundation","S.H. Cowell Foundation","Salesforce Foundation","San Francisco 49ers Social Justice Grant","Sartain Lanier Family Foundation","Schultz Family Foundation","Sergey Brin Family Foundation","Sherwood Foundation","Siegel Family Endowment","Silicon Schools Fund","Silver Giving Foundation","SisterFund","Sobrato Family Foundation","Spencer Foundation","Stand Together","Stavros Niarchos Foundation","Stupski Foundation","Target Foundation","TD Charitable Foundation","Texas Instruments Foundation","TJX Foundation","TNTP","Truist Foundation","Turrell Fund","Unum Charitable Giving Program","Valhalla Foundation","VELA Education Fund","Vermilion Healthcare Foundation","Vivo Foundation","W. Clement & Jessie V. Stone Foundation","Waukegan Schools Foundation","Weingart Foundation","Wells Fargo Foundation","Wellspring Philanthropic Fund","Willard and Pat Walker Charitable Foundation","William & Sheila Konar Foundation","William and Flora Hewlett Foundation","William G. and Marie Selby Foundation","William G. Baker, Jr. Memorial Fund","William Penn Foundation","Windsong Trust","WITH Foundation","Z. Smith Reynolds Foundation","Walton Family Foundation","Wallace Foundation","Brown Foundation","Ocean Reef Community Foundation","Carnegie Corporation","Catalyst Education","SchoolSmartKC","Hunt Institute","North Star Fund","Dreyfus Foundation","Western Kansas Community Foundation","NEA Foundation","W.K. Kellogg Foundation","Harold Anfang","Joyce Foundation","Lloyd A. Fry Foundation","Florence M. Muller Foundation","Mary Louise Dobson Foundation","Community Foundation for Cloud County","Stone Foundation","Schmitt Foundation","Abney Foundation","Staten Island Foundation","Selby Foundation","Abell Foundation","Belk Foundation","Goldseker Foundation","Joseph Drown Foundation","France-Merrick Foundation","Baker Fund","MacMillan Family Foundation","Baltimore Women's Giving Circle","Schusterman","Hewlett Foundation","Skyline Foundation","Schwab Foundation","Regions","Lockhart Vaughan","Whitehead Foundation","Powell Foundation","Hearst Foundations","Barra Foundation","Wirth Foundation","Robin Hood","Blaustein","Philip L. Graham Fund","Mabee Foundation","Sonora Area Foundation","Casey's","Brumley Foundation","Reynolds American","Carver Trust","Keystone Savings Foundation","McPherson County Community Foundation","Peoples Bank Foundation","Hillcrest Foundation","Lowe Foundation","Gulf Coast Medical Foundation","Marmion","Waco Foundation"];
+const COLS=["Tier","Grant Cycle","MCEL Program","Funder","Email","Website","Contact Person","Phone Number","Grant Name","Amount","Application Requirements","Funding Description (RFP)","Owner","Deadline","Submission Date","Action Item","Status","Notes"];
+const SCHEMA=`Return JSON with these string keys (use "" if unknown, never invent): funder, tier (1,2 or 3 as string), cycle, program, profile, grantName (if no specific grant or program name can be found, repeat the funder name), amount, requirements, description, maxOrgBudget (digits only: the largest annual organizational budget in dollars that the funder allows applicants to have, e.g. "500000"; "" if there is no cap), avgGrant (digits only: the funder's average or typical grant size in dollars, e.g. "25000"; "" if unknown), dateStatus ("posted" = the funder has published a specific upcoming deadline or opening date; "rolling" = no fixed deadline, rolling, quarterly or accepted any time; "not_posted" = the funder uses fixed cycles but has not yet published the next deadline, e.g. 2027 dates not announced, TBD, or only a past deadline is shown), deadlineText, deadlineISO (YYYY-MM-DD of the NEXT deadline or ""), geoScope ("national" = funds nationally or across many states; "priority" = funds in at least one of FL, GA, PA, NY, NJ, MD, DC, VA, TX, CA, IL, MO, KS, NE, IA, NC, SC; "other" = funds only outside those states; "" if unknown), inviteOnly ("yes" = invitation-only or no unsolicited proposals; "no" = open application, LOI or rolling submissions; "" if unknown), comparable (ONE named comparable grant the funder made to a similar education or leadership organization, written "Recipient, approximate year, amount if known"; write "unknown" if a real one cannot be named with confidence; never invent one), action, notes.
+profile: ONE string, one item per line, only what the source shows: "Website: ...", "Contact: name, title", "Email: ...", "Phone: ...", "Address: ...".
+Tier (put geography, invitation-only status and deadlines in the action field): 1 = STRONG FIT: the funder funds MCEL's areas of expertise (education, K-12 or school leadership development, principal or educator professional learning, leaders of color, equity in education, or another MCEL program area) AND has an open way in (not invitation-only) AND serves a priority state or is national; 2 = MEDIUM FIT: adjacent fit (workforce, youth, college access, community development, equity) where MCEL could frame a program; invitation-only funders max out at tier 2; 3 = LOWER-PRIORITY FIT: little stated overlap with MCEL's work, or the fit cannot be confirmed from the funder's site.
+program must name MCEL programs: NLI, MCEL Next, Principal Supervisor Lab, Leaders Developing Leaders, Who Has the Principal's Back, District Partnerships & Consulting, Resilient Leader National Convening, Women's Leadership Sprints, Research & Thought Leadership.
+notes: write ONE section only that starts with "PROGRAM FIT: <STRONG FIT, MEDIUM FIT or LOWER-PRIORITY FIT> for <program names>." (STRONG FIT for tier 1, MEDIUM FIT for tier 2, LOWER-PRIORITY FIT for tier 3) then 3-5 sentences explaining which specific MCEL program fits best and why (use the program descriptions above), whether the funder gives program/project support or general operating support, what to ask them to fund, and any limits on the fit stated factually (geography, eligibility, focus area). Rate the fit only as "STRONG FIT", "MEDIUM FIT" or "LOWER-PRIORITY FIT" and never write "weak fit", "poor fit", "not a fit", "mismatch" or "stretch"; describe low matches as "low priority" or "lower priority" and a secondary angle as "secondary angle". Do NOT write a "NOTES:" section, sources or remarks in this field; keep only the PROGRAM FIT paragraph. For invitation-only funders set inviteOnly "yes", start action with "RELATIONSHIP / INTRODUCTION NEEDED." and set tier no higher than 2. Write every field in neutral, third-person, factual language for MCEL's supervisor and team: never address the reader as "you", never cite sources and never describe the research process.`;
+const CTX=`MCEL builds leadership development for educational leaders, mainly male leaders of color: National Leadership Institute (9-month fellowship), MCEL Next (credentialing pipeline), Principal Supervisor Lab, Leaders Developing Leaders Summit, Resilient Leader Convening, Women's Leadership Sprints, district partnerships and consulting, and the Resilient Representative Leadership Framework. MCEL is only interested in grants of $10,000 or more: never suggest or include a funder whose average or typical grant is below $10,000. Prioritize grants of $10,000+. MCEL\'s annual operating budget is $1M or more, so MCEL does NOT qualify for funders that limit applicants to organizations with budgets below $1,000,000 (for example "budget under $500,000"): never suggest or include them. Also never suggest or include a funder that uses fixed application cycles but has not yet posted its next (2027) dates: those get dateStatus "not_posted". Rolling funders and funders with a posted upcoming date are fine.
+MCEL program descriptions: NLI = 9-month fellowship for male educational leaders of color (professional learning, executive coaching, RRL Framework and Toolkit, peer community); MCEL Next = credentialing and leadership pipeline helping aspiring leaders earn the administrative credential for formal school leadership; Leaders Developing Leaders Summit = national summit on 'Who Has the Principal's Back?' strengthening principal support and supervision; Principal Supervisor Lab = yearlong learning for aspiring, new and experienced principal supervisors; Resilient Leader National Convening = annual gathering with networking and wellness (plus Hispanic Male Leaders Pre-Conference); Women's Leadership Sprints; District Partnerships, Consulting & Professional Learning = customized district work on leadership development, coaching, pipelines, recruitment/retention, principal supervision, central-office coherence; Who Has the Principal's Back? initiative; Resilient, Representative Leadership Framework and Toolkit (10 Essential Competencies for Educational Leaders of Color); Research & Thought Leadership = independent research, evaluation, publications.`;
+const F=[["tier","Priority"],["cycle","Grant Cycle (Annual/Quarterly)"],["program","MCEL Program"],["funder","Funder"],["profile","Funder Profile (Contact Information)"],["grantName","Grant Name"],["amount","Amount"],["requirements","Application Requirements"],["description","Funding Description (RFP)"],["owner","Owner"],["deadlineText","Deadline"],["submissionDate","Submission Date"],["action","Action Item"],["status","Status"],["notes","Notes (Passwords/Account access, etc)"]];
+const WIDE=["profile","requirements","description","notes","action","program","cycle"];
+let lists=[{id:"l1",name:"List 1"}],cur="l1";
+let rows=[],sel=new Set(STATES),sample=null,dl=null,db=null;
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+function chips(){$("states").innerHTML=STATES.map(s=>`<button class="chip ${sel.has(s)?"on":""}" data-s="${s}">${NAMES[s]}</button>`).join("");}
+$("states").onclick=e=>{const s=e.target.dataset.s;if(!s)return;sel.has(s)?sel.delete(s):sel.add(s);chips();};
+chips();
+(async()=>{try{sample=await claude.use("sample");dl=await claude.use("downloads");db=await claude.use("db")}catch(e){}
+ loadSaved();
+ if(!sample){$("find").disabled=$("ext").disabled=$("sortn").disabled=true;$("m1").textContent="AI features are unavailable in this view. Open the artifact in claude.ai."}
+ if(!dl)$("exp").disabled=$("expAll").disabled=true;})();
+const LRE=/https?:\/\/[^\s<>"']+|[\w.+-]+@[\w-]+(?:\.[\w-]+)+/gi;
+function links(t){const out=[],seen=new Set();String(t||"").replace(LRE,m=>{m=m.replace(/[.,;:)\]]+$/,"");if(seen.has(m))return;seen.add(m);const em=!/^https?:/i.test(m);out.push({href:em?"mailto:"+m:m,label:em?m:m.replace(/^https?:\/\/(www\.)?/i,"").replace(/\/$/,"")})});return out}
+const lk=t=>{const L=links(t);return `<div class="lk">${L.map(x=>`<a href="${esc(x.href)}" target="_blank" rel="noopener noreferrer">${esc(x.label.length>60?x.label.slice(0,58)+"…":x.label)}</a>`).join("")}</div>`};
+const norm=n=>String(n||"").toLowerCase().replace(/&/g,"and").replace(/\b(the|inc|foundation|fund|trust|corporation|family)\b/g,"").replace(/[^a-z0-9]/g,"");
+const slug=n=>norm(n).slice(0,80)||"x";
+const EXN=EXIST.map(norm).filter(x=>x.length>=4);
+let lastRep=0,trash=[];
+function updUndo(){const b=$("undo");b.disabled=!trash.length;b.textContent=trash.length?`Undo delete (${trash.length})`:"Undo delete"}
+function pushTrash(e){trash.push(e);updUndo()}
+function undo(){const e=trash.pop();updUndo();if(!e)return;e.rows.forEach(r=>unmarkRemoved(rkey(r.list,r.id)));let n=0,skip=0,show=cur;
+ if(e.list&&!lists.some(x=>x.id===e.list.id)){lists.splice(Math.min(e.idx,lists.length),0,e.list);lists.forEach(saveList);show=e.list.id}
+ e.rows.forEach(r=>{if(rows.some(x=>x.id===r.id)){skip++;return}if(!lists.some(l=>l.id===(r.list||"l1"))){r.list=cur}rows.push(r);persist(r);n++;show=r.list||"l1"});
+ setCur(show);$("m3").style.display="block";$("m3").textContent=`Restored ${n} funder${n===1?"":"s"}${e.list?` and the list "${e.list.name}"`:""}.`+(skip?` ${skip} skipped because the funder was added again since.`:"")}
+$("undo").onclick=undo;
+$("vonly").onchange=()=>render();
+document.addEventListener("keydown",ev=>{if((ev.ctrlKey||ev.metaKey)&&!ev.shiftKey&&ev.key.toLowerCase()==="z"&&trash.length){const t=ev.target;if(t&&(t.isContentEditable||/^(INPUT|TEXTAREA)$/.test(t.tagName)))return;ev.preventDefault();undo()}});
+const listName=id=>(lists.find(l=>l.id===(id||"l1"))||{name:"another list"}).name;
+let removed=new Map();
+const rkey=(l,id)=>(l||"l1")+"__"+id;
+const remHere=()=>[...removed].filter(([k,v])=>(v.list||"l1")===cur);
+function markRemoved(r){const l=r.list||"l1",k=rkey(l,r.id),v={funder:r.funder,at:new Date().toISOString().slice(0,10),list:l,fid:r.id};removed.set(k,v);track(()=>db.collection("removed").doc(k).set(v));renderRemoved()}
+function unmarkRemoved(k){if(!removed.has(k))return;removed.delete(k);track(()=>db.collection("removed").doc(k).delete());renderRemoved()}
+function renderRemoved(){const e=$("rmv");if(!e)return;const R=remHere();if(!R.length){e.innerHTML="";return}
+ const was=e.querySelector("details")&&e.querySelector("details").open;
+ e.innerHTML=`<details${was?" open":""}><summary>Removed from this list (${R.length}): never suggested or re-added here</summary>${R.map(([k,v])=>`<div style="display:flex;gap:8px;align-items:center;margin:4px 0"><span style="flex:1">${esc(v.funder)} <span style="color:var(--mut)">· removed ${esc(v.at||"")}</span></span><button class="s" data-rs="${esc(k)}">Restore</button></div>`).join("")}</details>`}
+document.addEventListener("click",e=>{const id=e.target&&e.target.dataset&&e.target.dataset.rs;if(id)unmarkRemoved(id)});
+const view=()=>rows.filter(r=>(r.list||"l1")===cur);
+function saveList(l){track(()=>db.collection("lists").doc(l.id).set({name:l.name,ord:lists.indexOf(l),desc:l.desc||"",crit:l.crit||""}))}
+function delDoc(c,id){for(const k of [...pend.keys()])if(k.startsWith(id+"|"))pend.delete(k);track(()=>db.collection(c).doc(id).delete())}
+function ask(text,fn){const c=$("cf");c.style.display="block";c.innerHTML=esc(text)+'<button class="p" id="cfy">Yes</button><button class="s" id="cfn">Cancel</button>';$("cfy").onclick=()=>{c.style.display="none";fn()};$("cfn").onclick=()=>{c.style.display="none"};}
+function tabs(){$("tabs").innerHTML=lists.map(l=>{const n=rows.filter(r=>(r.list||"l1")===l.id).length;
+ return `<button class="tab ${l.id===cur?"on":""}" data-l="${l.id}" title="Double-click to rename"><span>${esc(l.name)}</span><span class="n">${n}</span>${l.id===cur&&lists.length>1?`<span class="xx" data-del="${l.id}" title="Delete list">×</span>`:""}</button>`}).join("")+`<button class="tab" id="addl" title="Add a list">+ Add list</button>`;}
+$("ldesc").addEventListener("input",()=>{const l=lists.find(x=>x.id===cur);if(!l)return;l.desc=$("ldesc").value;descL=l;setSt("Saving…");clearTimeout(descT);descT=setTimeout(flushDesc,250)});
+function lcPrev(){const l=lists.find(x=>x.id===cur),v=String((l&&l.crit)||"").replace(/\s+/g," ").trim(),e=$("lcprev");if(!e)return;e.textContent=v||"Click to add the search criteria used for this list";e.style.color=v?"":"var(--mut)"}
+function lcOpen(){const ta=$("lcrit"),l=lists.find(x=>x.id===cur);if(!l)return;ta.value=l.crit||"";$("lcprev").style.display="none";ta.style.display="block";$("lcbar").style.display="flex";$("lcmsg").textContent="";$("lcundo").style.display="none";ta.focus()}
+function lcClose(){$("lcrit").style.display="none";$("lcbar").style.display="none";$("lcprev").style.display="block";lcPrev()}
+$("lcprev").addEventListener("click",lcOpen);$("lcprev").addEventListener("keydown",e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();lcOpen()}});
+$("lcrit").addEventListener("input",()=>{const l=lists.find(x=>x.id===cur);if(!l)return;l.crit=$("lcrit").value;descL=l;setSt("Saving…");clearTimeout(descT);descT=setTimeout(flushDesc,250)});
+$("lcrit").addEventListener("blur",lcClose);$("lcrit").addEventListener("keydown",e=>{if(e.key==="Escape")$("lcrit").blur()});
+const LC_ST=new Set(["California","Florida","Georgia","Illinois","Iowa","Kansas","Maryland","Missouri","Nebraska","New Jersey","New York","North Carolina","Pennsylvania","South Carolina","Texas","Virginia","Washington, DC","Washington DC","Alabama","Alaska","Arizona","Arkansas","Colorado","Connecticut","Delaware","District of Columbia","Hawaii","Idaho","Indiana","Kentucky","Louisiana","Maine","Massachusetts","Michigan","Minnesota","Mississippi","Montana","Nevada","New Hampshire","New Mexico","North Dakota","Ohio","Oklahoma","Oregon","Rhode Island","South Dakota","Tennessee","Utah","Vermont","Washington","West Virginia","Wisconsin","Wyoming"]);
+const LC_TYPE=new Set(["Awards/Prizes","Challenge Grants","Endowment","Capital Campaigns","General Operating Support","Program Development","Matching Grants","Scholarships","Fellowships","Research","Seed Money","Technical Assistance","Equipment","Facilities"]);
+function organizeCrit(t){
+ const items=[];String(t||"").split(/\r?\n| · /).forEach(l=>{l=l.replace(/^[A-Z][A-Z &\/,'\-]+ \(\d+\):\s*/,"").trim();if(!l||/^X$/i.test(l))return;if(/[A-Za-z)]X$/.test(l))l=l.slice(0,-1).trim();if(l&&!/^X$/i.test(l)&&items[items.length-1]!==l)items.push(l)});
+ const seen=new Set(),L=[],O=[],D=[];
+ items.forEach(it=>{if(seen.has(it))return;seen.add(it);if(LC_ST.has(it))L.push(it);else if(/^Next \d+/i.test(it))D.push(it);else O.push(it)});
+ return [["LOCATIONS",L],["OTHER CRITERIA",O],["DEADLINE WINDOW",D]].filter(z=>z[1].length).map(z=>`${z[0]} (${z[1].length}): ${z[1].join(" · ")}`).join("\n\n")}
+let lcBak=null;
+$("lcbar").addEventListener("mousedown",e=>e.preventDefault());
+$("lcorg").addEventListener("click",()=>{const ta=$("lcrit"),v=ta.value;if(!v.trim()){$("lcmsg").textContent="Paste the criteria first.";return}if($("lcundo").style.display==="none")lcBak=v;ta.value=organizeCrit(v);ta.dispatchEvent(new Event("input"));$("lcundo").style.display="";$("lcmsg").textContent="Organized."});
+$("lcundo").addEventListener("click",()=>{if(lcBak===null)return;const ta=$("lcrit");ta.value=lcBak;ta.dispatchEvent(new Event("input"));$("lcundo").style.display="none";$("lcmsg").textContent="Restored your original text."});
+let descL=null,descT=null;function flushDesc(){clearTimeout(descT);if(descL){const l=descL;descL=null;if(lists.includes(l))saveList(l)}}
+function setCur(id){cur=id;try{localStorage.setItem("mcelCur",id)}catch(e){}render();}
+$("tabs").onclick=e=>{
+ if(e.target.id==="addl"){const k=lists.reduce((m,l)=>Math.max(m,parseInt((l.name.match(/^List (\d+)$/)||[0,0])[1])),lists.length)+1;const l={id:"l"+Date.now(),name:"List "+k};lists.push(l);saveList(l);setCur(l.id);return}
+ const del=e.target.dataset.del;if(del){const l=lists.find(x=>x.id===del),n=rows.filter(r=>(r.list||"l1")===del).length;
+  ask(`Delete "${l.name}" and its ${n} funder${n===1?"":"s"}? You can undo this with the Undo button.`,()=>{pushTrash({rows:rows.filter(r=>(r.list||"l1")===del),list:l,idx:lists.indexOf(l)});rows.filter(r=>(r.list||"l1")===del).forEach(r=>delDoc("funders",r.id));rows=rows.filter(r=>(r.list||"l1")!==del);lists=lists.filter(x=>x.id!==del);delDoc("lists",del);lists.forEach(saveList);setCur(lists[0].id)});return}
+ const t=e.target.closest(".tab[data-l]");if(t&&t.dataset.l!==cur)setCur(t.dataset.l)};
+$("tabs").ondblclick=e=>{const t=e.target.closest(".tab[data-l]");if(!t)return;const l=lists.find(x=>x.id===t.dataset.l);if(!l)return;
+ const sp=t.querySelector("span");const inp=document.createElement("input");inp.value=l.name;sp.replaceWith(inp);inp.focus();inp.select();
+ const done=()=>{const v=inp.value.trim();if(v&&v!==l.name){l.name=v;saveList(l)}tabs()};inp.onblur=done;inp.onkeydown=ev=>{if(ev.key==="Enter")inp.blur();if(ev.key==="Escape"){inp.value=l.name;inp.blur()}};inp.onclick=ev=>ev.stopPropagation()};
+function dupHtml(d){if(!d||!d.length)return"";const spc=x=>x.removed||x.budget||x.nodate||x.small||x.geo;const rm=d.filter(x=>x.removed),bd=d.filter(x=>x.budget),nd=d.filter(x=>x.nodate),sm=d.filter(x=>x.small),gx=d.filter(x=>x.geo),o=d.filter(x=>!spc(x)&&!x.here),h=d.filter(x=>x.here&&!spc(x));
+ const line=x=>`<div>${esc(x.funder)} · ${x.removed?"previously removed by you":x.geo?"funds only outside the priority states and is not national":x.small?"average grant $"+Math.round(x.small).toLocaleString()+", below MCEL's $10,000 minimum":x.nodate?"next (2027) dates not posted yet":x.budget?"caps applicant budgets at $"+Math.round(x.budget).toLocaleString()+", below MCEL's $1M+":x.here?"already in this list":"already in "+esc(x.list)}</div>`;
+ const parts=[];if(o.length)parts.push(o.length+" already in other lists");if(h.length)parts.push(h.length+" already in this list");if(rm.length)parts.push(rm.length+" previously removed");if(bd.length)parts.push(bd.length+" excluded for a budget cap under $1M");if(sm.length)parts.push(sm.length+" skipped for an average grant under $10,000");if(nd.length)parts.push(nd.length+" skipped because 2027 dates are not posted");if(gx.length)parts.push(gx.length+" skipped as outside the priority states");
+ return `<details open style="margin-top:8px"><summary>${parts.join(", ")} (not added)</summary>${o.concat(h,rm,bd,nd,sm,gx).map(line).join("")}</details>`;}
+function onSheet(f){const n=norm(f);return n.length>=4&&EXN.some(e=>n===e||(e.length>=6&&n.length>=6&&(n.includes(e)||e.includes(n))));}
+function persist(r){for(const k of [...pend.keys()])if(k.startsWith(r.id+"|"))pend.delete(k);track(()=>{const {id,_t,...d}=r;return db.collection("funders").doc(r.id).set(d)})}
+const pend=new Map();let saveChain=Promise.resolve(),saveTimer=null,failed=0;
+function setSt(t,bad){const e=$("sst");if(e){e.textContent=t;e.style.color=bad?"var(--warn)":"var(--mut)"}}
+function markDirty(r,k){pend.set(r.id+"|"+k,{r,k});setSt("Saving…");clearTimeout(saveTimer);saveTimer=setTimeout(flushAll,250)}
+let inflight=0,lastErr=null;
+function track(fn){if(!db)return Promise.resolve();inflight++;setSt("Saving…");
+ saveChain=saveChain.then(()=>fn()).then(()=>{lastErr=null},e=>{lastErr=e;setSt("Not saved: "+(e&&(e.code||e.message)||"error")+" (will retry on your next edit)",true)}).then(()=>{inflight--;if(!inflight&&!pend.size&&!descL&&!lastErr)setSt("All changes saved ✓")});return saveChain}
+function flushAll(){clearTimeout(saveTimer);flushDesc();if(!pend.size||!db)return saveChain;const items=[...pend.values()];pend.clear();
+ return track(async()=>{const by=new Map();items.forEach(({r,k})=>{if(!by.has(r.id))by.set(r.id,{r,keys:new Set()});by.get(r.id).keys.add(k)});
+  for(const {r,keys} of by.values()){if(!rows.includes(r))continue;try{const ref=db.collection("funders").doc(r.id);let cur=null;try{const sn=await ref.get();if(sn&&sn.exists)cur=sn.data()}catch(e){}
+   const {id,_t,...whole}=r;const next=cur?{...cur}:{...whole};keys.forEach(k=>{next[k]=r[k]});await ref.set(next)}
+   catch(e){keys.forEach(k=>pend.set(r.id+"|"+k,{r,k}));throw e}}})}
+document.addEventListener("focusout",e=>{if(e.target.closest&&e.target.closest("#tb,#ldesc,#lcrit"))flushAll()});
+document.addEventListener("visibilitychange",()=>{if(document.visibilityState==="hidden")flushAll()});
+window.addEventListener("pagehide",()=>{flushAll()});
+async function loadSaved(){const sv=$("sv");
+ if(!db){sv.textContent="Saving is unavailable in this view (sign in to claude.ai). Entries will not be kept.";return}
+ try{try{const ql=await db.collection("lists").get();const L=ql.docs.map(d=>({id:d.id,...d.data()})).sort((a,b)=>(a.ord||0)-(b.ord||0)).map(l=>({id:l.id,name:l.name||"List",desc:l.desc||"",crit:l.crit||""}));if(L.length)lists=L;}catch(e){}
+  const q=await db.collection("funders").get();q.docs.forEach(d=>{const v=d.data();if(v&&!rows.some(x=>x.id===d.id))rows.push(mig({...v,list:v.list||"l1",id:d.id}))});
+  try{const qr=await db.collection("removed").get();qr.docs.forEach(d=>{const v=d.data();if(v&&v.list){removed.set(d.id,{...v})}else if(v){const l="l1",k=rkey(l,d.id),nv={funder:v.funder,at:v.at||"",list:l,fid:d.id};removed.set(k,nv);track(()=>db.collection("removed").doc(k).set(nv));track(()=>db.collection("removed").doc(d.id).delete())}});renderRemoved()}catch(e){}
+  if(!lists.some(l=>l.id==="l1")&&rows.some(r=>r.list==="l1")){lists.unshift({id:"l1",name:"List 1"});saveList(lists[0])}
+  let sc=null;try{sc=localStorage.getItem("mcelCur")}catch(e){}cur=lists.some(l=>l.id===sc)?sc:lists[0].id;
+  render();sv.textContent=q.size?`${q.size} saved funders loaded across ${lists.length} list${lists.length>1?"s":""}.`:"Funders you find are saved automatically.";}
+ catch(e){sv.textContent="Could not load saved funders."}}
+function mig(r){if(!String(r.grantName||"").trim())r.grantName=r.funder||"";if(!r.profile){const l=[];if(r.website)l.push("Website: "+r.website);if(r.contact)l.push("Contact: "+r.contact);if(r.email)l.push("Email: "+r.email);if(r.phone)l.push("Phone: "+r.phone);r.profile=l.join("\n")}return r}
+const stripN=t=>String(t||"").replace(/\s*\bNOTES:[\s\S]*$/,"").trim();
+function add(list,run,dups){let n=0;lastRep=0;list.forEach(r=>{if(!r||!r.funder)return;r.notes=stripN(r.notes);
+ const id=slug(r.funder),ex=rows.find(x=>x.id===id);
+ if(!ex&&removed.has(rkey(cur,id))){if(!(run&&run.has(id))){if(run)run.add(id);if(dups)dups.push({funder:r.funder,removed:true})}return}
+ if(!ex&&(String(r.dateStatus||"").toLowerCase()==="not_posted"||(String(r.dateStatus||"").toLowerCase()!=="rolling"&&/^\d{4}-\d\d-\d\d$/.test(r.deadlineISO||"")&&r.deadlineISO<new Date().toISOString().slice(0,10)))){if(!(run&&run.has(id))){if(run)run.add(id);if(dups)dups.push({funder:r.funder,nodate:true})}return}
+ if(!ex){let ag=parseFloat(String(r.avgGrant||"").replace(/[^0-9.]/g,""));if(!(ag>0)){const m=String(r.amount||"").match(/average (?:grant|award)[^$\d]{0,12}\$?\s*([\d,]+(?:\.\d+)?)/i);if(m)ag=parseFloat(m[1].replace(/,/g,""))}if(ag>0&&ag<1e4){if(!(run&&run.has(id))){if(run)run.add(id);if(dups)dups.push({funder:r.funder,small:ag})}return}}
+ if(!ex){const mb=parseFloat(String(r.maxOrgBudget||"").replace(/[^0-9.]/g,""));if(mb>0&&mb<1e6){if(!(run&&run.has(id))){if(run)run.add(id);if(dups)dups.push({funder:r.funder,budget:mb})}return}}
+ if(!ex&&String(r.geoScope||"").toLowerCase()==="other"){if(!(run&&run.has(id))){if(run)run.add(id);if(dups)dups.push({funder:r.funder,geo:true})}return}
+ if(ex){if(run&&run.has(id))return;if(run)run.add(id);const here=(ex.list||"l1")===cur;if(here){ex.seen=(ex.seen||1)+1;lastRep++;}if(dups)dups.push({funder:ex.funder,list:listName(ex.list),here});return;}
+ const inv=String(r.inviteOnly||"").toLowerCase()==="yes";if(inv&&!/^RELATIONSHIP \/ INTRODUCTION NEEDED/i.test(String(r.action||"")))r.action=("RELATIONSHIP / INTRODUCTION NEEDED. "+String(r.action||"")).trim();
+ let tn=parseInt(r.tier);if(!(tn>=1&&tn<=3))tn=3;r.aiTier=String(tn);if(inv||!r.verifiedOn)tn=Math.max(tn,2);r.tier=String(tn);
+ r.comparable=String(r.comparable||"").trim();if(!r.comparable||/^unknown\b/i.test(r.comparable))r.comparable="unknown";
+ mig(r);r.id=id;r.list=cur;r.owner=r.owner||"Unique Alston";r.status=r.status||"Not Yet Started";r.submissionDate=r.submissionDate||"";
+ r.seen=1;r.firstFound=new Date().toISOString().slice(0,10);r.onSheet=onSheet(r.funder);if(r.onSheet)lastRep++;
+ rows.push(r);if(run)run.add(id);persist(r);n++;});render();return n;}
+function days(r){if(!r.deadlineISO)return null;return Math.ceil((new Date(r.deadlineISO+"T23:59:00")-new Date())/864e5);}
+function render(){
+ const vk=r=>{const v=vDate(r);return /^\d{4}-/.test(v)?v:(v?"0":"")};
+ rows.sort((a,b)=>((parseInt(a.tier)||9)-(parseInt(b.tier)||9))||(vk(b)>vk(a)?1:vk(b)<vk(a)?-1:0)||String(a.funder||"").localeCompare(String(b.funder||"")));
+ tabs();const VA=view(),V=$("vonly").checked?VA.filter(r=>vDate(r)):VA;{const l=lists.find(x=>x.id===cur),ta=$("ldesc");if(l&&document.activeElement!==ta&&ta.value!==(l.desc||""))ta.value=l.desc||""}if($("lcrit").style.display==="none")lcPrev();renderRemoved()
+ $("tb").innerHTML=V.map(r=>{const d=days(r);
+  const cells=F.map(([k])=>{let badge="";if(k==="funder")badge=(r.seen>1?`<br><span class="tag hot">Repeat · seen ${r.seen}×</span>`:"")+(r.onSheet?`<br><span class="tag hot">Already on your sheet</span>`:"")+(isRel(r)?`<br><span class="tag">Relationship</span>`:"")+(!vDate(r)&&needList(r).length?`<br><span class="tag hot">Needs verification: ${esc(needList(r).join(", "))}</span>`:"")+(r.comparable?`<div class="note" style="font-size:12px;margin-top:4px">Comparable grant: ${esc(r.comparable)}</div>`:"");if(k==="tier"&&!vDate(r)&&String(r.aiTier)==="1"&&String(r.tier)==="2")badge=`<br><span class="tag">Capped at 2 until verified</span>`;if(k==="deadlineText"&&d!==null)badge=d>=0?`<br><span class="tag ${d<=21?"hot":""}">${d<=21?"Due in ":""}${d} days</span>`:`<br><span class="tag hot">Passed</span>`;
+   return `<td class="${WIDE.includes(k)?"wide":""}" data-k="${k}"><div contenteditable="plaintext-only">${esc(r[k])}</div>${lk(r[k])}${badge}</td>`}).join("");
+  return `<tr data-id="${r.id}" class="${d!==null&&d>=0&&d<=21?"soon":""}">${src(r)}${cells}<td><button class="x" data-r="${r.id}" title="Remove">×</button></td></tr>`}).join("");
+ $("m3").style.display=V.length?"none":"block";if(!V.length)$("m3").textContent=VA.length?"No verified funders in this list yet. Untick Verified only to see all rows.":"Nothing yet in this list. Run a search or paste a funder page above.";
+ $("count").textContent=VA.length?(V.length<VA.length?`(${V.length} of ${VA.length} shown)`:`(${VA.length} in this list)`):"";const nd=VA.filter(needR).length;$("rsq").textContent=nd?`Research request (${nd})`:"Research request";}
+$("tb").addEventListener("input",e=>{const td=e.target.closest("td[data-k]");if(!td)return;const r=rows.find(x=>x.id===td.parentNode.dataset.id);if(r){r[td.dataset.k]=e.target.innerText;const lkd=td.querySelector(".lk");if(lkd)lkd.outerHTML=lk(r[td.dataset.k]);markDirty(r,td.dataset.k);}});
+$("tb").onclick=e=>{const id=e.target.dataset.r;if(id){const rm=rows.find(r=>r.id===id);if(rm){pushTrash({rows:[rm]});markRemoved(rm)}rows=rows.filter(r=>r.id!==id);delDoc("funders",id);render();}};
+const vDate=r=>{if(r.verifiedOn)return String(r.verifiedOn);const m=String(r.notes||"").match(/Verified on funder site\s*:?\s*(\d{4}-\d{2}-\d{2})?/i);return m?(m[1]||"yes"):""};
+const needR=r=>!vDate(r);
+const isRel=r=>String(r.inviteOnly||"").toLowerCase()==="yes"||/^RELATIONSHIP \/ INTRODUCTION NEEDED/i.test(String(r.action||""));
+function needList(r){const n=[],num=v=>parseFloat(String(v||"").replace(/[^0-9.]/g,""))>0;if(!num(r.avgGrant)&&!/\d/.test(String(r.amount||"")))n.push("grant size");if(!r.dateStatus&&!r.deadlineISO)n.push("dates");if(!r.geoScope)n.push("geography");if(!r.inviteOnly&&!isRel(r))n.push("open or invitation-only");if(!r.comparable||/^unknown/i.test(String(r.comparable)))n.push("comparable grant");if(!/(Website|Email|Phone):/i.test(String(r.profile||"")))n.push("contact");return n}
+const src=r=>{const vd=vDate(r),m=vd?[vd,vd==="yes"?"":vd]:null;const via=r.verifiedVia||(/via web fetch/i.test(r.notes||"")?"web fetch":"");
+ return m?`<td style="text-align:center;white-space:nowrap" title="Checked against the funder's own website${via?" via "+via:""}${m[1]?" on "+m[1]:""}"><span class="tag" style="font-size:15px">✓</span>${m[1]?`<div class="note" style="font-size:11px">${m[1]}</div>`:""}${via?`<div class="note" style="font-size:11px">${via}</div>`:""}</td>`
+  :`<td style="text-align:center" title="Not yet checked against the funder's own website. Details come from AI knowledge or pasted listings, so verify on the funder's site."><span class="tag hot" style="font-size:15px">○</span><div class="note" style="font-size:11px;color:var(--warn)">Unverified</div></td>`};
+let rqB=0;
+$("rsq").onclick=async()=>{const allN=view().filter(needR).map(r=>r.funder);if(!allN.length){$("m3").style.display="block";$("m3").textContent="Every funder has already been verified on its own website.";return}
+ const nb=Math.ceil(allN.length/10);if(rqB>=nb)rqB=0;const bn=rqB+1,need=allN.slice(rqB*10,rqB*10+10);rqB++;
+ const txt=`Research and verify these ${need.length} funders for my MCEL Grant Finder (https://claude.ai/artifact/XrNwcis99eF3XuRkSjEhGv) using Claude in Chrome.
+
+SEARCH METHOD (do this for every funder, never guess a web address): 1) In Chrome, open Google and search the funder name plus the grant or program name (for example "Earl Bane Foundation community improvement grants"). 2) Pick the funder's own official website from the results (not Candid, GrantStation or a directory). 3) Open that site and browse it: home, About, Grants or Apply, Eligibility, Deadlines, FAQ, Contact, Board or Staff, and any downloadable guidelines, so every field below is read from the site itself. 4) Record the page URLs you used. If Google shows no official site after two different searches, say so and leave the row unverified (do not set verifiedOn). If Chrome blocks a site, try the same site's www or https version, then fall back to a direct web fetch and set verifiedVia to "web fetch".
+
+SOURCE RULE: the funder's own official website is the authoritative source. Use third-party listings (Candid, GrantStation, GrantCue, directories) only to find the official site, never as the final answer. If the website and any saved entry disagree, the website wins: overwrite the saved value and say what changed. Do not guess; leave a field blank if the site doesn't state it.
+
+FOR EACH FUNDER, open the official site and collect everything that fits these sheet columns:
+1. Funder Profile (Contact Information): website URL, general email, phone, mailing address, and a named program officer or contact for education or leadership grants, one labeled item per line.
+2. Grant Name: the exact program or grant category name. If no specific grant or program name can be found, repeat the funder name.
+3. Amount: stated award range or typical size, plus any cap or minimum.
+4. Grant Cycle and Deadline: exact dates, rolling or invitation-only status, board meeting dates, and the next upcoming deadline from today's date.
+5. Application Requirements: process (LOI first, portal, email, invite only), required documents, eligibility rules (501(c)(3), budget size, board makeup), geographic limits, exclusions, and any waiting periods.
+6. Funding Description: mission, focus areas, populations served, and what they fund or explicitly don't fund.
+7. Fit check against MCEL (leadership development for educators of color, principal supervision, district partnerships): first check grant size (MCEL only wants grants of $10,000 or more: if the average or typical grant is below $10,000, write "GRANT SIZE: average grant $X is below MCEL\'s $10,000 minimum" in Notes and "Remove from list" in Action), then check budget eligibility (MCEL\'s annual operating budget is $1M or more; if the site limits applicants to budgets below $1,000,000, write "BUDGET ELIGIBILITY: MCEL\'s $1M+ budget exceeds this funder\'s cap of $X" in Notes and "Remove from list" in Action), then check dates (if the funder uses fixed cycles and has NOT posted its next 2027 deadline, write "DATE NOT POSTED" in Notes and "Remove from list until 2027 dates are posted" in Action; rolling funders are fine), then note any limits the site reveals (geography, eligibility, focus area) factually and rate the fit only as strong, medium or lower priority (never "weak", "poor", "not a fit" or "mismatch"), suggest the MCEL program to pitch, and set Priority (put geography, invitation-only status and deadlines in the Action Item): 1 = STRONG FIT: the funder funds MCEL's areas of expertise (education, K-12 or school leadership development, principal or educator professional learning, leaders of color, equity in education, or another MCEL program area), has an open way in (not invitation-only), and serves a priority state or is national; 2 = MEDIUM FIT: adjacent fit (workforce, youth, college access, community development, equity) where MCEL could frame a program, or any invitation-only funder (invitation-only funders max out at Priority 2; start their Action with "RELATIONSHIP / INTRODUCTION NEEDED."); 3 = LOWER-PRIORITY FIT: little stated overlap with MCEL's work, or fit cannot be confirmed from the site. New leads were capped at Priority 2 while unverified; once a funder is verified, set the Priority the site supports, including 1. In the Notes cell, write ONLY one paragraph starting "PROGRAM FIT:" that explains, using MCEL's Programs & Initiatives cheat sheet, which specific program (NLI, MCEL Next, Principal Supervisor Lab, LDL Summit, Resilient Leader Convening, Women's Leadership Sprints, District Partnerships, Who Has the Principal's Back, RRL Framework, Research & Thought Leadership) fits best and why, whether the funder gives program/project support or general operating support, and any limits on the fit stated factually. Use only the wording STRONG FIT, MEDIUM FIT or LOWER-PRIORITY FIT (never "weak fit", "poor fit", "not a fit", "mismatch" or "stretch"; say "low priority" or "secondary angle" instead). Do NOT add a "NOTES:" section; the Notes cell keeps only the PROGRAM FIT paragraph (put the reason for the Priority inside that paragraph in one sentence if needed).
+8. Action Item: the concrete next step and any time-sensitive flag.
+
+VERIFY existing entries too: compare each saved field to the website and correct errors. Also set geoScope ("national", "priority" or "other"), inviteOnly ("yes" or "no") and comparable (one named grant to a similar organization: recipient and year, from the funder's site, annual report or 990; otherwise "unknown"). Write every field in neutral, third-person, factual language for MCEL's supervisor and team; never address the reader as "you". Then set the field verifiedOn to today's date (YYYY-MM-DD) and verifiedVia to "Chrome" (or "web fetch"); the ✓ symbol in the app reads verifiedOn. Do not write verification text, source URLs or a NOTES section into the Notes cell. In your chat summary, list the source page URLs and anything that changed or could not be confirmed.
+
+WORKING RULES: official public pages only. Do not log into GrantStation, Candid or any account, and do not submit any forms. Write results to the saved list, then report a short summary of what changed, anything time-sensitive, and any funder that no longer looks like a fit.
+
+FUNDERS: ${need.join("; ")}`;
+ let ok=false;try{await navigator.clipboard.writeText(txt);ok=true}catch(e){}
+ $("m3").style.display="block";$("m3").textContent=ok?`Copied batch ${bn} of ${nb} (${need.length} funders). Paste it into a chat with Claude: `+need.join(", ")+(nb>1?". Click Research request again for the next batch.":""):txt;};
+$("clr").onclick=()=>{const V=view();if(!V.length)return;ask(`Clear all ${V.length} funders from "${listName(cur)}"? This also deletes them from saved memory.`,()=>{pushTrash({rows:V.slice()});V.forEach(r=>{delDoc("funders",r.id);markRemoved(r)});rows=rows.filter(r=>!V.includes(r));render();});};
+async function ai(prompt,msg){
+ try{return await sample.json(prompt,{modelTier:"complex",cache:false,onText:()=>{msg.textContent="Working…"}})}
+ catch(e){msg.textContent=e.code==="not_granted"?"Permission was declined.":e.code==="rate_limited"?"Too many requests. Wait a minute and try again.":"Something went wrong: "+(e.message||e.code);return null}}
+$("find").onclick=async()=>{
+ const st=[...sel].map(s=>NAMES[s]).join(", ");if(!sel.size){$("m1").textContent="Select at least one state.";return}
+ $("find").disabled=true;$("m1").textContent="Searching…";
+ const have=[...EXIST,...rows.map(r=>r.funder),...remHere().map(([k,v])=>v.funder)].join("; ");
+ const seed=rows.filter(r=>String(r.tier)==="1"&&vDate(r)).slice(0,20).map(r=>`- ${r.funder} (${String(r.program||"").replace(/\s+/g," ").slice(0,80)}; ${String(r.description||"").replace(/\s+/g," ").slice(0,160)})`).join("\n");
+ const p=`You are an expert nonprofit grant researcher. ${CTX}
+Find 10 real private, family, community or corporate funders that are PEERS of MCEL's existing funders: funders that co-fund the same kinds of grantees (K-12 and school leadership, principal development, educator pipelines, educators of color, professional learning), follow the same giving patterns, or belong to the same regional or national education-funding networks.
+MCEL's existing funders and prospects from its fundraising workbook, plus funders already tracked or removed. Use them as patterns for peer funders, and do NOT suggest any of them: ${have}.
+Strongest verified fits so far (model new leads on these):
+${seed||"(none yet)"}
+HARD REQUIREMENTS for every lead: serves at least one priority state (${st}) or funds nationally; average or typical grant of $10,000 or more; no cap on applicant budgets below $1,000,000. Put funders serving the selected states ahead of purely national funders. Invitation-only funders are allowed: set inviteOnly "yes".
+For every lead, name ONE comparable grant the funder made to a similar organization (recipient and approximate year). If a real one cannot be named with confidence, write "unknown"; never invent one.
+Only include funders you are confident exist. Never invent contacts, emails, amounts or dates; leave unknown fields empty.
+${SCHEMA}
+Return a JSON array of 10 objects.`;
+ const r=await ai(p,$("m1"));$("find").disabled=false;
+ if(r){const dups=[];const n=add((Array.isArray(r)?r:r.funders||[]).map(x=>({...x,notes:x.notes||"",verifiedOn:"",verifiedVia:""})),null,dups);$("m1").innerHTML=esc(`Added ${n} leads to ${listName(cur)}. All are unverified and capped at Priority 2; use Research request to verify them in batches of 10.`)+dupHtml(dups);}};
+$("sortn").onclick=async()=>{const names=[...new Set($("names").value.split(/\r?\n/).map(s=>s.replace(/^[\s\d.)\-•*]+/,"").trim()).filter(s=>s.length>2))];if(!names.length){$("m1b").textContent="Paste at least one funder name.";return}
+ $("sortn").disabled=true;let added=0,stopped=false;const dups=[],run=new Set();
+ for(let i=0;i<names.length;i+=40){const part=names.slice(i,i+40);$("m1b").textContent=`Sorting ${i+1} to ${i+part.length} of ${names.length}…`;
+  const p=`${CTX}
+These funder names were exported from Candid or GrantStation. For EACH name, using general knowledge only, sort it by fit with MCEL and write a fit note. Do not supply amounts, deadlines, contacts, requirements or descriptions. Fill only: funder (the name exactly as given), grantName (repeat the funder name), tier, program, geoScope, inviteOnly, comparable, notes, and action (only "RELATIONSHIP / INTRODUCTION NEEDED." for invitation-only funders, otherwise ""). Use "" for anything not known with confidence.
+${SCHEMA}
+Return a JSON array with one object per name.
+
+NAMES:
+${part.join("\n")}`;
+  const r=await ai(p,$("m1b"));if(!r){stopped=true;break}
+  added+=add((Array.isArray(r)?r:r.funders||[]).map(x=>({...x,amount:"",avgGrant:"",maxOrgBudget:"",dateStatus:"",deadlineText:"",deadlineISO:"",cycle:"",profile:"",requirements:"",description:"",verifiedOn:"",verifiedVia:"",notes:x.notes||""})),run,dups)}
+ $("sortn").disabled=false;if(added&&!stopped)$("names").value="";
+ $("m1b").innerHTML=esc(`${stopped?"Stopped early. ":""}Added ${added} of ${names.length} names to ${listName(cur)}, sorted by priority. Amounts, dates and contacts stay blank until verification.`)+dupHtml(dups)};
+let stopFlag=false;$("stp").onclick=()=>{stopFlag=true;$("m2").textContent="Stopping after the current sections…"};
+function chunks(t,max=7000){const out=[];let cur="";t.split("\n").forEach(l=>{if(cur.length+l.length>max&&cur){out.push(cur);cur=""}cur+=l+"\n"});if(cur.trim())out.push(cur);return out;}
+$("ext").onclick=async()=>{const t=$("paste").value.trim();if(t.length<40){$("m2").textContent="Paste GrantStation or Candid text first.";return}
+ const parts=chunks(t),run=new Set(),skipped=[],dups=[];let done=0,added=0,reps=0,failed=0,i=0;stopFlag=false;
+ $("ext").disabled=true;$("stp").style.display="";
+ const today=new Date().toISOString().slice(0,10),stl=STATES.map(x=>NAMES[x]).join(", ");
+ const proc=async idx=>{
+  const p=`${CTX}
+The text below is part of a GrantStation or Candid results list and may contain MANY grants or funders. Extract EVERY distinct funder that plausibly qualifies for MCEL, one object per funder. The list was already filtered by the user's saved search criteria, so be inclusive: include any funder whose giving touches education, school or educator leadership, professional development, workforce, equity or general operating support, and that serves a priority state (${stl}) or is national or regional. Exclude only clear mismatches (capital or construction only, individuals only, strictly local outside the priority states, average grant below $10,000, no education link, applicant budget cap below $1,000,000, fixed cycle with next dates not yet posted) and list them under skipped with a short reason. Use only facts in the text. Today is ${today}.
+${SCHEMA}
+Return JSON: {"qualified":[...objects],"skipped":[{"funder":"","reason":""}]}.
+
+TEXT:
+${parts[idx]}`;
+  let r=null;
+  for(let a=0;a<3&&!r&&!stopFlag;a++){try{r=await sample.json(p,{modelTier:"default",cache:false})}catch(e){if(e.code==="rate_limited"){await new Promise(z=>setTimeout(z,15000*(a+1)));continue}if(e.code==="not_granted")stopFlag=true;break}}
+  if(!r)failed++;else{const q=Array.isArray(r)?r:(r.qualified||[]);added+=add(q,run,dups);reps+=lastRep;(r.skipped||[]).forEach(x=>skipped.push(x));}
+  done++;$("m2").textContent=`Processed ${done} of ${parts.length} sections · ${added} funders added`;};
+ const worker=async()=>{while(!stopFlag){const idx=i++;if(idx>=parts.length)return;await proc(idx)}};
+ $("m2").textContent=`Reading ${parts.length} sections…`;
+ i=1;await proc(0);await Promise.all([worker(),worker(),worker()]);
+ $("ext").disabled=false;$("stp").style.display="none";
+ let m=`${stopFlag&&done<parts.length?"Stopped. ":"Done. "}${added} new funders added to ${listName(cur)} from ${done} of ${parts.length} sections. ${skipped.length} skipped.`;
+ if(failed)m+=` ${failed} section${failed>1?"s":""} failed; paste again to retry (repeats won't duplicate).`;
+ $("m2").innerHTML=esc(m)+dupHtml(dups)+(skipped.length?`<details style="margin-top:8px"><summary>Skipped funders</summary>${skipped.map(x=>`<div>${esc(x.funder)}: ${esc(x.reason)}</div>`).join("")}</details>`:"");
+ if(!failed&&!stopFlag)$("paste").value="";
+ $("m2").innerHTML+=`<div style="margin-top:8px">Next: open Claude in Chrome on this page and paste the research request (below).</div>`;rqB=0;$("rsq").click();};
+const sheetName=n=>String(n).replace(/[\[\]:*?\/\\]/g,"").slice(0,31)||"Sheet";
+const mkws=V=>{const ws=XLSX.utils.aoa_to_sheet([F.map(x=>x[1]),...V.map(r=>F.map(([k])=>k==="grantName"&&!String(r[k]||"").trim()?(r.funder||""):(r[k]??"")))]);ws["!cols"]=F.map(([k])=>({wch:WIDE.includes(k)?50:k==="tier"?9:22}));
+ V.forEach((row,ri)=>F.forEach(([k],ci)=>{const L=links(row[k]);if(L.length){const a=XLSX.utils.encode_cell({r:ri+1,c:ci});if(ws[a])ws[a].l={Target:L[0].href,Tooltip:L[0].label}}}));return ws};
+async function save(wb,name){const buf=XLSX.write(wb,{bookType:"xlsx",type:"array"});
+ try{await dl.save({filename:name,data:new Blob([buf],{type:"application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"})})}catch(e){if(e.code!=="declined")alert("Export failed: "+(e.message||e.code))}}
+const today=()=>new Date().toISOString().slice(0,10);
+$("exp").onclick=async()=>{const V=view();if(!V.length){$("m3").style.display="block";$("m3").textContent="Add funders to this list before exporting.";return}
+ const wb=XLSX.utils.book_new();XLSX.utils.book_append_sheet(wb,mkws(V),sheetName(listName(cur)));
+ await save(wb,`MCEL-${sheetName(listName(cur)).replace(/\s+/g,"-")}-${today()}.xlsx`)};
+$("expAll").onclick=async()=>{if(!rows.length){$("m3").style.display="block";$("m3").textContent="Nothing to export yet.";return}
+ const wb=XLSX.utils.book_new(),used=new Set();
+ lists.forEach(l=>{const V=rows.filter(r=>(r.list||"l1")===l.id);let n=sheetName(l.name),k=2;while(used.has(n.toLowerCase()))n=sheetName(l.name).slice(0,28)+" "+k++;used.add(n.toLowerCase());XLSX.utils.book_append_sheet(wb,mkws(V),n)});
+ await save(wb,`MCEL-Grant-Funding-all-lists-${today()}.xlsx`)};
+render();
+</script></body></html>
+
+</body></html>

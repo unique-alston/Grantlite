@@ -18,7 +18,9 @@ concern education, leadership or equity, or go to an MCEL peer.
 import datetime
 import os
 import re
+import shutil
 import statistics
+import subprocess
 import sys
 import urllib.request
 import xml.etree.ElementTree as ET
@@ -215,6 +217,31 @@ def save(con, row, keep):
     return True
 
 
+def iter_xml(path):
+    """Yield (name, bytes) for each XML file in a bulk zip. Some IRS zips use Deflate64,
+    which Python's zipfile cannot read; those are unpacked with the unzip tool instead."""
+    with zipfile.ZipFile(path) as z:
+        names = [n for n in z.namelist() if n.endswith(".xml")]
+        try:
+            z.read(names[0])
+            for n in names:
+                yield n, z.read(n)
+            return
+        except NotImplementedError:
+            pass
+    tmp = path + ".d"
+    shutil.rmtree(tmp, ignore_errors=True)
+    subprocess.run(["unzip", "-q", "-o", path, "-d", tmp], check=True)
+    try:
+        for dirpath, _, files in os.walk(tmp):
+            for f in files:
+                if f.endswith(".xml"):
+                    with open(os.path.join(dirpath, f), "rb") as fh:
+                        yield f, fh.read()
+    finally:
+        shutil.rmtree(tmp, ignore_errors=True)
+
+
 def process_batch(con, batch, peers):
     if con.execute("SELECT 1 FROM ingest_log WHERE batch=?", (batch,)).fetchone():
         print(batch, "already done", flush=True)
@@ -225,28 +252,24 @@ def process_batch(con, batch, peers):
     if not os.path.exists(path):
         fetch("%s/%s/%s.zip" % (BASE, year, batch), path)
     n_ret = n_gm = 0
-    with zipfile.ZipFile(path) as z:
-        for member in z.namelist():
-            if not member.endswith(".xml"):
-                continue
-            b = z.read(member)
-            head = b[:6000]
-            is_pf = b"<ReturnTypeCd>990PF</ReturnTypeCd>" in head
-            if not is_pf and not (b"<ReturnTypeCd>990</ReturnTypeCd>" in head and b"<IRS990ScheduleI" in b):
-                continue
-            try:
-                rec = parse_return(b)
-            except ET.ParseError:
-                continue
-            if not rec["ein"] or not rec["grants"]:
-                continue
-            rec["object_id"] = os.path.basename(member).split("_")[0]
-            n_ret += 1
-            row, keep = summarize(rec, peers)
-            if save(con, row, keep):
-                n_gm += 1
-            if n_ret % 500 == 0:
-                con.commit()  # short transactions so the web app can write meanwhile
+    for member, b in iter_xml(path):
+        head = b[:6000]
+        is_pf = b"<ReturnTypeCd>990PF</ReturnTypeCd>" in head
+        if not is_pf and not (b"<ReturnTypeCd>990</ReturnTypeCd>" in head and b"<IRS990ScheduleI" in b):
+            continue
+        try:
+            rec = parse_return(b)
+        except ET.ParseError:
+            continue
+        if not rec["ein"] or not rec["grants"]:
+            continue
+        rec["object_id"] = os.path.basename(member).split("_")[0]
+        n_ret += 1
+        row, keep = summarize(rec, peers)
+        if save(con, row, keep):
+            n_gm += 1
+        if n_ret % 500 == 0:
+            con.commit()  # short transactions so the web app can write meanwhile
     con.execute("INSERT OR REPLACE INTO ingest_log VALUES (?,?,?,?)",
                 (batch, n_ret, n_gm, datetime.datetime.now().isoformat(timespec="seconds")))
     con.commit()

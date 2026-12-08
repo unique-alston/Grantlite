@@ -40,11 +40,14 @@ DAF_RE = re.compile(r"CHARITABLE GIFT FUND|SCHWAB CHARITABLE|CHARITABLE ENDOWMEN
                     r"RENAISSANCE CHARITABLE|PROGRAM FOR CHARITABLE GIVING|DAFGIVING|GOLDMAN SACHS PHILANTHROPY|"
                     r"FIDELITY INVESTMENTS CHARITABLE|GLOBAL IMPACT|AMERICA GIVES|CYBERGRANTS|GIVINGA|"
                     r"RAYMOND JAMES CHARITABLE|EDWARD JONES CHARITABLE|US CHARITABLE GIFT|U S CHARITABLE GIFT|"
-                    r"CHARITABLE SOLUTIONS|BANK OF AMERICA CHARITABLE|DONOR ADVISED|ACT FOR AMERICA")
+                    r"CHARITABLE SOLUTIONS|BANK OF AMERICA CHARITABLE|DONOR ADVISED|ACT FOR AMERICA|"
+                    # fiscal sponsors: they re-grant for projects they host, not open grantmakers
+                    r"TIDES FOUNDATION|NEW VENTURE FUND|ROCKEFELLER PHILANTHROPY ADVISORS|WINDWARD FUND|HOPEWELL FUND|"
+                    r"SIXTEEN THIRTY FUND|PANORAMA GLOBAL|MULTIPLYING GOOD|COMMUNITY INITIATIVES|SOCIAL IMPACT COMMONS")
 
 
 GRANTMAKER_RE = re.compile(r"\b(FOUNDATION|FUND|TRUST|ENDOWMENT|UNITED WAY|PHILANTHROP\w*|GIVING)\b")
-NOT_FUNDER_RE = re.compile(r"\b(KIPP|SCHOOLS?|UNIVERSITY|COLLEGE|ASSOCIATION|INSTITUTE|ACADEMY|HOSPITAL|HEALTH SYSTEM|"
+NOT_FUNDER_RE = re.compile(r"\b(KIPP|SCHOOLS?|UNIVERSITY|COLLEGE|ASSOCIATION|INSTITUTE|ACADEMY|HOSPITALS?|HEALTH SYSTEMS?|MEDICAL|"
                            r"ALUMNI|ATHLETIC|BOOSTER|PTA|PTO|SCHOLARSHIP)\b")
 
 
@@ -92,9 +95,27 @@ def main():
 
     # multi-year signals from the grants table
     hist = {}
+    # Leadership and equity signals count only for K-12 school and educator grants, so that
+    # large funders' unrelated "professional development" or "equity" grants do not inflate scores.
+    k12 = ("(recipient_norm || ' ' || upper(ifnull(purpose,''))) GLOB '*SCHOOL*' OR "
+           "(recipient_norm || ' ' || upper(ifnull(purpose,''))) GLOB '*PRINCIPAL*' OR "
+           "(recipient_norm || ' ' || upper(ifnull(purpose,''))) GLOB '*EDUCATOR*' OR "
+           "(recipient_norm || ' ' || upper(ifnull(purpose,''))) GLOB '*TEACHER*' OR "
+           "(recipient_norm || ' ' || upper(ifnull(purpose,''))) GLOB '*K-12*' OR "
+           "(recipient_norm || ' ' || upper(ifnull(purpose,''))) GLOB '*K12*' OR "
+           "(recipient_norm || ' ' || upper(ifnull(purpose,''))) GLOB '*SUPERINTENDENT*'")
+    moc = ("(recipient_norm || ' ' || upper(ifnull(purpose,''))) GLOB '*OF COLOR*' OR "
+           "(recipient_norm || ' ' || upper(ifnull(purpose,''))) GLOB '*BLACK MALE*' OR "
+           "(recipient_norm || ' ' || upper(ifnull(purpose,''))) GLOB '*BLACK MEN*' OR "
+           "(recipient_norm || ' ' || upper(ifnull(purpose,''))) GLOB '*LATINO MEN*'")
+    not_higher_ed = ("NOT ((recipient_norm || ' ' || upper(ifnull(purpose,''))) GLOB '*UNIVERSITY*' OR "
+                     "(recipient_norm || ' ' || upper(ifnull(purpose,''))) GLOB '*MEDIC*' OR "
+                     "(recipient_norm || ' ' || upper(ifnull(purpose,''))) GLOB '*HOSPITAL*' OR "
+                     "(recipient_norm || ' ' || upper(ifnull(purpose,''))) GLOB '*RESEARCH*')")
     for ein, peers, leader, equity, years, mcel in con.execute(
-            "SELECT ein, group_concat(DISTINCT CASE WHEN peer<>'MCEL' THEN peer END), sum(leader), sum(equity), "
-            "group_concat(DISTINCT tax_year), max(peer='MCEL') FROM grants GROUP BY ein"):
+            "SELECT ein, group_concat(DISTINCT CASE WHEN peer<>'MCEL' THEN peer END), "
+            "sum(leader=1 AND edu=1 AND (%s) AND %s), sum(equity=1 AND edu=1 AND ((%s) OR (%s)) AND %s), "
+            "group_concat(DISTINCT tax_year), max(peer='MCEL') FROM grants GROUP BY ein" % (k12, not_higher_ed, k12, moc, not_higher_ed)):
         hist[ein] = (set(p for p in (peers or "").split(",") if p), leader or 0, equity or 0, years or "", mcel or 0)
 
     # where each grantmaker's education grants go (all stored years)
@@ -134,10 +155,10 @@ def main():
         peers, leader, equity, years, mcel = hist.get(ein, (set(), 0, 0, "", 0))
         pscore = sum(weights.get(p, 0.5) for p in peers)
         edu_share = (edu_a or 0) / total if total else 0
-        score = (10 * pscore + 2.5 * min(leader, 12) + 3 * min(equity, 6) + 6 * edu_share
+        score = (10 * pscore + 2 * min(leader, 8) + 2.5 * min(equity, 5) + 6 * edu_share
                  + (3 if in_pri else 0) + (2 if national else 0)
                  + (2 if inv == 0 else 0) + min(4, math.log10(max(total, 1)) - 4))
-        strong_signal = pscore > 0 or (leader >= 2 and equity >= 1)
+        strong_signal = pscore > 0 or (leader >= 3 and equity >= 1)
         if strong_signal and inv != 1:
             tier = "1"
         elif strong_signal or leader >= 2 or equity >= 1 or edu_share >= 0.5:
@@ -149,9 +170,9 @@ def main():
         if peers:
             reasons.append("Funds MCEL peers: " + ", ".join(sorted(peers)))
         if leader:
-            reasons.append("%d leadership or educator-development grants" % leader)
+            reasons.append("%d K-12 school or educator leadership and development grants" % leader)
         if equity:
-            reasons.append("%d grants naming educators or men of color, or educational equity" % equity)
+            reasons.append("%d K-12 equity grants or grants naming educators or men of color" % equity)
         reasons.append("%d%% of grant dollars to education" % round(edu_share * 100))
         reasons.append("average grant %s, %s paid in %s" % (money(avg), money(total), ty))
         reasons.append("home state %s; %d%% of education dollars to priority states%s" % (
